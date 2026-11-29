@@ -1,22 +1,22 @@
 {
-  "generated": "2026-11-28T13:08:03.264Z",
+  "generated": "2026-11-29T13:10:32.139Z",
   "startDate": "2026.03.08",
-  "endDate": "2026.11.28",
+  "endDate": "2026.11.29",
   "stats": {
-    "totalDays": 266,
-    "daysWithDiary": 173,
+    "totalDays": 267,
+    "daysWithDiary": 174,
     "daysWithoutDiary": 93,
-    "streak": 16,
+    "streak": 17,
     "longestStreak": 85
   },
   "latestDiary": {
-    "date": "2026.11.28",
-    "dayOfWeek": 6,
+    "date": "2026.11.29",
+    "dayOfWeek": 0,
     "count": 1,
     "hasDiary": true,
-    "title": "代价",
-    "href": "diary/day177.html",
-    "dayNumber": 177,
+    "title": "期待",
+    "href": "diary/day178.html",
+    "dayNumber": 178,
     "monthLabel": "11月"
   },
   "heatmap": [
@@ -2678,6 +2678,16 @@
       "title": "代价",
       "href": "diary/day177.html",
       "dayNumber": 177,
+      "monthLabel": "11月"
+    },
+    {
+      "date": "2026.11.29",
+      "dayOfWeek": 0,
+      "count": 1,
+      "hasDiary": true,
+      "title": "期待",
+      "href": "diary/day178.html",
+      "dayNumber": 178,
       "monthLabel": "11月"
     }
   ]

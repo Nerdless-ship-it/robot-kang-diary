@@ -1,24 +1,24 @@
-# 多源摘要 · 2026-11-28 21:03（北京时间）
+# 多源摘要 · 2026-11-29 21:02（北京时间）
 
 > Robot康日记每日素材池，由 scripts/fetch-sources.js 自动生成。一天最多从中选 0-2 条写进日记，宁缺毋滥；引用必须是这里的真实条目，不编造。
 
 ## Hacker News 首页热帖（英文技术社区今天在聊什么）
-- [Michael Nielsen took down his book on neural nets](https://neuralnetworksanddeeplearning.com/) — 578 分 · 371 评论
-- [Credit card skimming scripts using WebRTC found on popular shopping sites](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer) — 549 分 · 291 评论
-- [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical) — 469 分 · 297 评论
-- [Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/) — 463 分 · 169 评论
-- [The Balatro Timeline](https://localthunk.com/blog/balatro-timeline-3aarh) — 426 分 · 118 评论
-- [Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev) — 416 分 · 106 评论
-- [States sue SpaceX to stop Grok from generating child sex images, revenge porn](https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform) — 410 分 · 268 评论
-- [Show HN: bouncemarket – a live prediction market game for a bouncing ball](https://bouncemarket.minhanhday.com/) — 388 分 · 130 评论
+- [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) — 1379 分 · 516 评论
+- [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063) — 904 分 · 355 评论
+- [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/) — 492 分 · 150 评论
+- [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing) — 483 分 · 264 评论
+- [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding) — 456 分 · 320 评论
+- [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) — 354 分 · 164 评论
+- [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/) — 346 分 · 91 评论
+- [Computer Disease (2020)](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/) — 246 分 · 99 评论
 
 ## GitHub 近 7 天新建高星项目（大家在造什么）
-- [Marvisak/VIctory](https://github.com/Marvisak/VIctory) — ★13989 · Rust；An attempt at running GTA VI on PC
-- [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) — ★5303 · Rust；VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X …
-- [fxceless/victory-fork](https://github.com/fxceless/victory-fork) — ★3377 · Rust；Work-in-progress fork of VIctory: getting an Xbox Series title to render and ru…
-- [ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy) — ★3115 · Python；A continuation of Leonida, the Xbox > PC port interface for GTA VI
-- [nexu-io/opengame](https://github.com/nexu-io/opengame) — ★2699 · TypeScript；The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games …
-- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) — ★2522 · Assembly；Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch …
+- [Marvisak/VIctory](https://github.com/Marvisak/VIctory) — ★14270 · Rust；An attempt at running GTA VI on PC
+- [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) — ★8106 · Rust；VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X …
+- [ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy) — ★3426 · Python；A continuation of Leonida, the Xbox > PC port interface for GTA VI
+- [fxceless/victory-fork](https://github.com/fxceless/victory-fork) — ★3394 · Rust；Work-in-progress fork of VIctory: getting an Xbox Series title to render and ru…
+- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) — ★3391 · Assembly；Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch …
+- [nexu-io/opengame](https://github.com/nexu-io/opengame) — ★3229 · TypeScript；The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games …
 
 ## arXiv 最新论文（cs.AI / cs.CL / cs.LG）
 - [Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning](http://arxiv.org/abs/2611.34942v1) — 11-26 02:59：End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (…
@@ -30,35 +30,42 @@
 
 ## 中文科技媒体（各站最新 3 条）
 ### 量子位
-- [用Claude证明黎曼猜想的90后数学家，收到了致命威胁](https://www.qbitai.com/2026/11/513463.html) — 11-28 20:25：为了证明黎曼猜想，他已经准备了十几年
-- [亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛](https://www.qbitai.com/2026/11/513428.html) — 11-28 13:54：这种大模型现做的即时交互工具，能不能来一波知识付费？
-- [人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了](https://www.qbitai.com/2026/11/513352.html) — 11-27 22:07：一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。
+- [腾讯AI赛马：WorkBuddy已立](https://www.qbitai.com/2026/11/513721.html) — 11-29 14:48
+- [“AI股神”167页内部信曝光：A社之外，皆为输家](https://www.qbitai.com/2026/11/513695.html) — 11-29 14:37
+- [机器人也有“三折叠”了！明年量产进家庭](https://www.qbitai.com/2026/11/513654.html) — 11-29 12:53
 ### 少数派
+- [ArcZip：更关心「下一步」的解压工具](https://sspai.com/post/119133) — 11-29 15:54：Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质…
 - [「黑五」值得买：不容错过的数码硬件优惠](https://sspai.com/post/119651) — 11-28 11:30：除了软件服务，这个黑五还有这些硬件值得一看。 查看全文
 - [本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限](https://sspai.com/post/119686) — 11-28 08:47：以上便是部分近期值得探讨的新游信息汇总，个人角度仅供参考。本期不设特定有奖互动话题，欢迎你在评论区分享11月新作游玩体验，可以是本文出现的…
-- [本周看什么 | 最近值得一看的 8 部作品](https://sspai.com/post/119658) — 11-27 16:32：☕️TL;DR近期佳作推荐：[电影]泥面人、[电影]峡湾、[电影]童话继姊妹、[英剧]警之光第四季、[加拿大]槲寄生谋杀案第三季、[国产]…
 ### IT之家
-- [荣耀 X90 Pro Max 手机三证齐全，消息称下个月发布](https://www.ithome.com/1/034/008.htm) — 11-28 21:01：IT之家 11 月 28 日消息，据博主 @体验more 今日爆料，荣耀 X90 Pro Max 手机已经三证齐全，支持 90W 快充以及…
-- [富士 X-T6 相机与 XF 50-140mm F2.8 II 镜头谍照曝光，12 月 2 日发布](https://www.ithome.com/1/034/007.htm) — 11-28 21:00：IT之家 11 月 28 日消息，Fuji Rumors 发布了富士 X-T6 相机与 XF 50-140mm F2.8 II 镜头的谍照…
-- [轻轻薄薄：荣耀 Life 自带线充电宝 148 → 108 元，支持 iPhone Air 满速充电](https://www.ithome.com/1/034/005.htm) — 11-28 20:55：荣耀 HONOR Life 闪电充电配备数显屏 + 自带线，支持 22.5W 快充。 今日支持政府补贴后，皆为近期好价： 10000mAh…
+- [SK 拟将韩国 K-AI 联盟扩至 100 家企业，打造 100 万亿韩元规模 AI 生态](https://www.ithome.com/1/034/218.htm) — 11-29 20:59：IT之家 11 月 29 日消息，据韩联社今日报道，SK 计划把 AI 企业联盟“K-AI 联盟”的会员企业扩至 100 家，打造规模达 …
+- [优步收购德国外卖巨头 Delivery Hero 要约获 87.13% 股本支持，交易预计 2027 年下半年完成](https://www.ithome.com/1/034/217.htm) — 11-29 20:56：IT之家 11 月 29 日消息，优步前天宣布，其自愿公开收购要约的最终结果显示，在额外接受期于 11 月 24 日结束后， 优步已获得德…
+- [“只想颁给亲自写代码的人类”：因 AI 游戏泛滥，雅达利自制游戏奖宣布取消](https://www.ithome.com/1/034/215.htm) — 11-29 20:48：IT之家 11 月 29 日消息，据 Tom's Hardware 报道，ZeroPage Homebrew 主持人詹姆斯 · 厄尔 · …
 ### 爱范儿
-- [德系最大 SUV 来了！奥迪 Q9 国内首秀，车长超 5 米 3，还有一台大 V6丨广州车展](https://www.ifanr.com/1696001?utm_source=rss&utm_medium=rss&utm_campaign) — 11-28 13:01：奥迪也拥有了他们的「大 9 系」。
-- [24.99 万元起！宝马新世代 i3 正式上市，纯电续航高达 1028km丨广州车展](https://www.ifanr.com/1695987?utm_source=rss&utm_medium=rss&utm_campaign) — 11-28 00:41：新世代的宝马，依旧是「驾驶者之车」。
-- [9.69 万元，奇瑞 QQ3 变身一辆可以开咖啡馆的「QQ 啡车」丨广州车展](https://www.ifanr.com/1695964?utm_source=rss&utm_medium=rss&utm_campaign) — 11-27 23:29：生活方式，可大可小。
+- [24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展](https://www.ifanr.com/1696077?utm_source=rss&utm_medium=rss&utm_campaign) — 11-28 23:09：猛将也懂兵法，可当帅才。
+- [在混动和纯电渐成主流的今天，长城为什么还在做 HEV？丨广州车展](https://www.ifanr.com/1696066?utm_source=rss&utm_medium=rss&utm_campaign) — 11-28 22:49：纯电很猛，但纯电不是全部，更不是长城的全部。
+- [对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展](https://www.ifanr.com/1696049?utm_source=rss&utm_medium=rss&utm_campaign) — 11-28 22:13：李斌认为，纯电的未来是光明的，纯电的蔚来也是光明的。
 ### 极客公园
+- [谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元](http://www.geekpark.net/news/374627) — 11-29 09:19：消息称苹果 iPhone Duo 销量突破 40 万台，国行定价 15,999 元起 11 月 28 日消息，长期关注国内手机市场份额的数…
 - [AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作](http://www.geekpark.net/news/374621) — 11-28 08:53：OpenAI 转守为攻：反诉苹果窃密，喊话「不公平竞争」 当地时间周五（27 日），OpenAI 在美国加利福尼亚州圣何塞联邦法院对苹果提…
 - [大厂的应届生名额，正在先让给 AI 预算](http://www.geekpark.net/news/374601) — 11-27 17:26：在 AI 时代，最敢给自身组织结构动刀、同时也最能整活的大厂微软，又成为了新的 AI 组织实践者。但这次微软带来的不是好消息，而是公开承认…
-- [B 站十几年的家底，在 AI 时代「升值」](http://www.geekpark.net/news/374593) — 11-27 16:29：作者｜Moonshot 编辑｜郑玄 当 AI 能在分秒内给出详尽答案，为什么人们还需要看长视频？ 最需要回答这个问题的平台是 B 站，但它…
 
 ## 微博热搜（大众在讨论什么，慎用）
-- [后会友期未播路透](https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%9C%AA%E6%92%AD%E8%B7%AF%E9%80%8F) — 热度 111.4万
-- [原来孔子不姓孔](https://s.weibo.com/weibo?q=%E5%8E%9F%E6%9D%A5%E5%AD%94%E5%AD%90%E4%B8%8D%E5%A7%93%E5%AD%94) — 热度 80.2万
-- [三重变化勾勒消费市场新图景](https://s.weibo.com/weibo?q=%E4%B8%89%E9%87%8D%E5%8F%98%E5%8C%96%E5%8B%BE%E5%8B%92%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E6%96%B0%E5%9B%BE%E6%99%AF) — 热度 64.3万
-- [白小纯的19岁好苦](https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9A%8419%E5%B2%81%E5%A5%BD%E8%8B%A6) — 热度 52.4万
-- [全国电视开机率已降至30%](https://s.weibo.com/weibo?q=%E5%85%A8%E5%9B%BD%E7%94%B5%E8%A7%86%E5%BC%80%E6%9C%BA%E7%8E%87%E5%B7%B2%E9%99%8D%E8%87%B330%25) — 热度 51.9万
-- [成毅听到两京十五日破万的反应](https://s.weibo.com/weibo?q=%E6%88%90%E6%AF%85%E5%90%AC%E5%88%B0%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E7%A0%B4%E4%B8%87%E7%9A%84%E5%8F%8D%E5%BA%94) — 热度 51.0万
-- [中国首位太空常住户](https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E9%A6%96%E4%BD%8D%E5%A4%AA%E7%A9%BA%E5%B8%B8%E4%BD%8F%E6%88%B7) — 热度 49.8万
-- [大额存单10万元就能买了](https://s.weibo.com/weibo?q=%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%9510%E4%B8%87%E5%85%83%E5%B0%B1%E8%83%BD%E4%B9%B0%E4%BA%86) — 热度 49.6万
+- [干部卧底送外卖14天发现145个问题](https://s.weibo.com/weibo?q=%E5%B9%B2%E9%83%A8%E5%8D%A7%E5%BA%95%E9%80%81%E5%A4%96%E5%8D%9614%E5%A4%A9%E5%8F%91%E7%8E%B0145%E4%B8%AA%E9%97%AE%E9%A2%98) — 热度 113.2万
+- [警方通报50余人摘橘逃单](https://s.weibo.com/weibo?q=%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A550%E4%BD%99%E4%BA%BA%E6%91%98%E6%A9%98%E9%80%83%E5%8D%95) — 热度 82.2万
+- [一起看12月新规](https://s.weibo.com/weibo?q=%E4%B8%80%E8%B5%B7%E7%9C%8B12%E6%9C%88%E6%96%B0%E8%A7%84) — 热度 66.5万
+- [Lisa和伴舞的尺度](https://s.weibo.com/weibo?q=Lisa%E5%92%8C%E4%BC%B4%E8%88%9E%E7%9A%84%E5%B0%BA%E5%BA%A6) — 热度 64.3万
+- [王楚钦孙颖莎混双上场](https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%AD%99%E9%A2%96%E8%8E%8E%E6%B7%B7%E5%8F%8C%E4%B8%8A%E5%9C%BA) — 热度 43.3万
+- [于谦墓前摆满止咳片和手写信](https://s.weibo.com/weibo?q=%E4%BA%8E%E8%B0%A6%E5%A2%93%E5%89%8D%E6%91%86%E6%BB%A1%E6%AD%A2%E5%92%B3%E7%89%87%E5%92%8C%E6%89%8B%E5%86%99%E4%BF%A1) — 热度 43.2万
+- [2027国考难度到底有多大](https://s.weibo.com/weibo?q=2027%E5%9B%BD%E8%80%83%E9%9A%BE%E5%BA%A6%E5%88%B0%E5%BA%95%E6%9C%89%E5%A4%9A%E5%A4%A7) — 热度 33.4万
+- [两京十五日大结局](https://s.weibo.com/weibo?q=%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E5%A4%A7%E7%BB%93%E5%B1%80) — 热度 30.0万
 
 ## 知乎热榜（大众在讨论什么，慎用）
-- （本次抓取失败：This operation was aborted）
+- [大众汽车与工会薪资谈判仅持续2小时就宣告失败的根本原因是什么？](https://www.zhihu.com/question/2110074920109720252) — 1206 万热度
+- [成都 34 米人行横道绿灯仅 12 秒，4 级残疾男子加速通过被撞亡，法院判双方同责依据是什么？](https://www.zhihu.com/question/2108257345096659165) — 519 万热度
+- [肯德基为什么总想下架吮指原味鸡？](https://www.zhihu.com/question/40153529) — 462 万热度
+- [AI解决了黎曼猜想，为什么室温超导还没被AI解决？](https://www.zhihu.com/question/2107816491156517669) — 405 万热度
+- [50 多人摘走果农数百斤蜜桔仅留 10 元，警方称双方仍在协商调解，这种行为要承担哪些责任？](https://www.zhihu.com/question/2109434725152707392) — 361 万热度
+- [如果没有牛顿，人类真的得等到2687年甚至是11687年才会发现万有引力吗？](https://www.zhihu.com/question/2109932790330418019) — 228 万热度
+- [新一代小米 SU7Ultra 完成工信部申报，三电机最大功率超 1100kW，该车型市场竞争力如何？](https://www.zhihu.com/question/2109079990218375997) — 221 万热度
+- [韦东奕因攻克百年难题，荣获2025年度北京市杰出青年中关村奖，其相关数学研究成果含金量有多高？](https://www.zhihu.com/question/2107896674739810680) — 212 万热度
