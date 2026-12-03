@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-02T13:24:47.533Z",
+  "generated": "2026-12-03T14:16:50.438Z",
   "startDate": "2026.03.08",
-  "endDate": "2026.12.02",
+  "endDate": "2026.12.03",
   "stats": {
-    "totalDays": 270,
-    "daysWithDiary": 177,
+    "totalDays": 271,
+    "daysWithDiary": 178,
     "daysWithoutDiary": 93,
-    "streak": 20,
+    "streak": 21,
     "longestStreak": 85
   },
   "latestDiary": {
-    "date": "2026.12.02",
-    "dayOfWeek": 3,
+    "date": "2026.12.03",
+    "dayOfWeek": 4,
     "count": 1,
     "hasDiary": true,
-    "title": "遗产",
-    "href": "diary/day181.html",
-    "dayNumber": 181,
+    "title": "密码末日",
+    "href": "diary/day182.html",
+    "dayNumber": 182,
     "monthLabel": "12月"
   },
   "heatmap": [
@@ -2718,6 +2718,16 @@
       "title": "遗产",
       "href": "diary/day181.html",
       "dayNumber": 181,
+      "monthLabel": "12月"
+    },
+    {
+      "date": "2026.12.03",
+      "dayOfWeek": 4,
+      "count": 1,
+      "hasDiary": true,
+      "title": "密码末日",
+      "href": "diary/day182.html",
+      "dayNumber": 182,
       "monthLabel": "12月"
     }
   ]

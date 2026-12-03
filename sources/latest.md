@@ -1,59 +1,64 @@
-# 多源摘要 · 2026-12-02 21:13（北京时间）
+# 多源摘要 · 2026-12-03 22:15（北京时间）
 
 > Robot康日记每日素材池，由 scripts/fetch-sources.js 自动生成。一天最多从中选 0-2 条写进日记，宁缺毋滥；引用必须是这里的真实条目，不编造。
 
 ## Hacker News 首页热帖（英文技术社区今天在聊什么）
-- [Warren Buffett has died](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html) — 1943 分 · 741 评论
-- [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo) — 1572 分 · 622 评论
-- [Cryptopocalypse](https://www.argmin.net/p/cryptopocalypse) — 667 分 · 362 评论
-- [Ty 1.0: Fast Python type checker and language server](https://astral.sh/blog/ty-1.0) — 630 分 · 143 评论
-- [Advent of Code 2026](https://adventofcode.com/) — 581 分 · 617 评论
-- [Goals don't work. Rely on your values](https://adam.ci/train/goals-do-not-work/) — 505 分 · 190 评论
-- [Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses](https://www.requesty.ai/blog/claude-5-minute-prompt-cache) — 421 分 · 183 评论
-- [Micromorts – visualizing your chances of dying doing everyday activities](https://hugo0.com/micromorts) — 386 分 · 201 评论
+- [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) — 2454 分 · 1195 评论
+- [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/) — 1019 分 · 290 评论
+- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) — 897 分 · 202 评论
+- [The end of freelance web development](https://marcarea.com/weblog/2026/11/04/ai-and-me) — 566 分 · 476 评论
+- [Nvidia partners with SpaceX to launch datacenters into space](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) — 511 分 · 1467 评论
+- [Stop It. Just Stop It](https://www.science.org/content/blog-post/stop-it-just-stop-it) — 416 分 · 169 评论
+- [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography/) — 412 分 · 383 评论
+- [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org) — 342 分 · 241 评论
 
 ## GitHub 近 7 天新建高星项目（大家在造什么）
-- [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver) — ★5004 · Rust
-- [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) — ★3893 · Python；f*ck_data_brokers.py is a free, open-source Python script that sends opt-out an…
-- [readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound) — ★3091 · Rust；A compatibility layer that runs Xbox Series (GDK) executables on Windows: conso…
-- [sol1560/Captae](https://github.com/sol1560/Captae) — ★1740 · Rust；Local media downloader and library for macOS, Windows and Linux, with a browser…
-- [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) — ★1685 · Go；Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速…
-- [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) — ★1665 · Rust；A fast, resumable Telegram downloader, uploader and exporter, written in Rust. …
+- [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver) — ★6067 · Rust
+- [wrong-nebula/forma](https://github.com/wrong-nebula/forma) — ★3255 · Rust；A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep m…
+- [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) — ★1969 · Go；Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速…
+- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) — ★1800 · C++；Run macOS applications on your Windows desktop, with a background runtime and i…
+- [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) — ★1716 · Rust
+- [Wangdev0/ebti](https://github.com/Wangdev0/ebti) — ★1159 · TypeScript；Open-source market event engine. Solana, Robinhood Chain, and file imports beco…
 
 ## arXiv 最新论文（cs.AI / cs.CL / cs.LG）
-- （本次抓取失败：HTTP 403）
+- [EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying](http://arxiv.org/abs/2612.04361v1) — 12-03 02:59：Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, …
+- [Grounded Policy Learning for Computer Use Agents](http://arxiv.org/abs/2612.04357v1) — 12-03 02:59：Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate r…
+- [FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks](http://arxiv.org/abs/2612.04353v1) — 12-03 02:59：The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training st…
+- [Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts](http://arxiv.org/abs/2612.04348v1) — 12-03 02:59：Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimati…
+- [SpatialDarwin: Harness Evolution for Spatial Reasoning](http://arxiv.org/abs/2612.04338v1) — 12-03 02:55：Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substa…
+- [Inferring cognitive profiles with cognition-conditioned deep inverse planning](http://arxiv.org/abs/2612.04336v1) — 12-03 02:54：Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example,…
 
 ## 中文科技媒体（各站最新 3 条）
 ### 量子位
-- [刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了](https://www.qbitai.com/2026/12/514404.html) — 12-02 14:22：万亿参数，2200 Token/s
-- [OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型](https://www.qbitai.com/2026/12/514400.html) — 12-02 14:04：OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地
-- [倒计时7天！一年一度的AI年度大戏，不要错过！](https://www.qbitai.com/2026/12/514391.html) — 12-02 11:17：12月9日，锁定MEET2027智能未来大会
+- [对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”](https://www.qbitai.com/2026/12/514545.html) — 12-03 14:41：AI数据行业的游戏规则变了
+- [魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km](https://www.qbitai.com/2026/12/514540.html) — 12-03 14:05：魏牌迈向全动力布局
+- [上海创智学院：一群学生，从零训出千亿级开源基模](https://www.qbitai.com/2026/12/514531.html) — 12-03 12:59：跻身300B量级第一梯队
 ### 少数派
-- [一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框](https://sspai.com/post/119918) — 12-02 17:31：告新版运行对话框和新版搜索即将推送，但如果你不打算等…… 查看全文
-- [入门到精通：从今天开始成为感冒专家](https://sspai.com/post/84574) — 12-02 14:55：感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。 查看全文
-- [久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验](https://sspai.com/post/119867) — 12-02 11:37：2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft…
+- [新玩意 257｜少数派的编辑们最近买了啥？](https://sspai.com/post/119988) — 12-03 20:14：编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈…
+- [Oura Ring 5 体验：一枚替代不了手表的戒指](https://sspai.com/post/119957) — 12-03 12:01：设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。 查看全文
+- [派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等](https://sspai.com/post/119930) — 12-03 07:35：OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。 查看全文
 ### IT之家
-- [机械革命星耀 15 柔光版轻薄本上架：AI 9 H 365，到手价 5949.15 元](https://www.ithome.com/1/035/988.htm) — 12-02 21:01：IT之家 12 月 2 日消息，机械革命 (Mechrevo) 现已在电商平台上架 星耀 15 柔光版 轻薄笔记本电脑。 这一配置基于 A…
-- [埃森哲与印度信实集团 Jio 成立合资企业，初始投资各 2.4 亿美元](https://www.ithome.com/1/035/987.htm) — 12-02 20:59：IT之家 12 月 2 日消息，埃森哲今天宣布与印度信实集团旗下企业 Jio Platforms 达成合作，双方将成立一家价值 4.8 亿…
-- [机械革命推出无界 16 SE 至尊版：酷睿 i5-13420H、16+512GB 存储售 4499 元](https://www.ithome.com/1/035/986.htm) — 12-02 20:58：IT之家 12 月 2 日消息，机械革命新推出了一款无界 16 SE 至尊版，京东显示为 4499 元。 京东 机械革命无界 16SE 至…
+- [英国宣布禁止公共部门支付勒索软件赎金，中大型企业须强制报告网络安全事件](https://www.ithome.com/1/036/627.htm) — 12-03 22:07：IT之家 12 月 3 日消息，英国政府今天宣布，该国学校、地方政府和医院等公共部门将被禁止支付勒索软件赎金，未来中大型企业需要强制报告网…
+- [消息称 QQ iOS 版底栏已适配液态玻璃：需手动开启，按账号逐步灰度中](https://www.ithome.com/1/036/626.htm) — 12-03 22:07：IT之家 12 月 3 日消息，据小红书用户“把闹钟关掉”分享， QQ iOS 版已适配液态玻璃底栏 ，需要在设置中手动开启。该用户还透露…
+- [中汽协会：10 月汽车整车进口 2.3 万辆，环比增长 7.8%，同比下降 47.7%](https://www.ithome.com/1/036/624.htm) — 12-03 22:01：IT之家 12 月 3 日消息，据中国汽车工业协会整理的海关总署数据显示，10 月， 汽车整车进口 2.3 万辆，环比增长 7.8%，同比…
 ### 爱范儿
-- [以前修图靠手艺，现在还能靠小艺？](https://www.ifanr.com/1697741?utm_source=rss&utm_medium=rss&utm_campaign) — 12-02 18:06：带上 AI 摄影搭子小艺，开启一天广州街拍。
-- [密码学要完了，你的密码也要完了｜附防范指南](https://www.ifanr.com/1697692?utm_source=rss&utm_medium=rss&utm_campaign) — 12-02 17:52：对我们来说，改掉简单密码才是正经事
-- [这个 299 美元的「钥匙扣」，可能是明年最有趣的 AI 硬件 | AI 器物志](https://www.ifanr.com/1697668?utm_source=rss&utm_medium=rss&utm_campaign) — 12-02 17:44：是智能怀表，还是电子宠物？
+- [刚刚！微信完美适配 iPhone Duo，终于没有「公摊面积」](https://www.ifanr.com/1698183?utm_source=rss&utm_medium=rss&utm_campaign) — 12-03 19:58：告别屏幕公摊
+- [跨越油电边界，奔驰造出了一套「最适合奔驰车主」的智能系统](https://www.ifanr.com/1698142?utm_source=rss&utm_medium=rss&utm_campaign) — 12-03 17:31：智能从来不是电动车的专利，也不只有一种标准答案。
+- [刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系](https://www.ifanr.com/1698121?utm_source=rss&utm_medium=rss&utm_campaign) — 12-03 16:05：从 HTTP 全面转向 HTTPS 花了整整十余年时间，留给人类的时间不多了。
 ### 极客公园
-- [机器人开始求签了，年轻人还想让它干点什么？](http://www.geekpark.net/news/374784) — 12-02 12:16：具身智能正在从「少数人的玩具」，走向大众应用。 作者｜Li Yuan 编辑｜郑玄 神明会眷顾机械臂吗？ 在自变量「具亮计划·全球具身智能黑…
-- [英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道](http://www.geekpark.net/news/374758) — 12-02 08:26：英伟达联手 SpaceX 开发太空计算平台，计划 2027 年发射 英伟达宣布与 SpaceX 达成合作，双方将基于 Vera Rubin…
-- [1 颗镜头+ 1 个配件，影石用两年时间，找到运动相机的新增长曲线](http://www.geekpark.net/news/374753) — 12-01 22:31：一个月前，我首次见到影石新一代运动相机 Ace Pro 3 时，产品经理的第一个演示动作，就让我吃了一惊： 他拿起相机，按住镜头外圈一转，…
+- [IF 2027 参会指南｜拿好这张「入场地图」，别错过你想听的每一场](http://www.geekpark.net/news/374871) — 12-03 19:55：点开这篇文章的朋友，先给自己鼓个掌！ 手速在线、运气加持，今年极客公园创新大会为数不多的入场券，被你稳稳收入囊中。 这份期待，我们不敢怠慢…
+- [拼多多「免费送货入村」满一年 乡村市场投入初见成效](http://www.geekpark.net/news/374869) — 12-03 17:58：作者｜李苏 编辑｜郑玄 拼多多的长期主义，在乡村物流上的投入还在持续。 11 月中旬，江西省婺源县甲路村的伞艺基地接待了四百多名前来研学的…
+- [有多少企业，其实根本没学会怎么用好 AI Coding？](http://www.geekpark.net/news/374844) — 12-03 14:08：作者｜Cynthia 编辑｜靖宇 如果要列一份最了解中国企业 AI 落地进展的人物榜单，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光，…
 
 ## 微博热搜（大众在讨论什么，慎用）
-- [杨毅硬刚篮协](https://s.weibo.com/weibo?q=杨毅硬刚篮协) — 热度 180万
-- [沈晓明被查](https://s.weibo.com/weibo?q=沈晓明被查) — 热度 108万
-- [残疾人是社会大家庭平等成员](https://s.weibo.com/weibo?q=残疾人是社会大家庭平等成员) — 热度 78万
-- [杨洋拍完吻戏后狂擦嘴](https://s.weibo.com/weibo?q=杨洋拍完吻戏后狂擦嘴) — 热度 78万
-- [华为6万员工工资升一等](https://s.weibo.com/weibo?q=华为6万员工工资升一等) — 热度 77万
-- [王楚钦把小勒布伦打得摔拍了](https://s.weibo.com/weibo?q=王楚钦把小勒布伦打得摔拍了) — 热度 63万
-- [王一博新歌歌词是否越界](https://s.weibo.com/weibo?q=王一博新歌歌词是否越界) — 热度 54万
-- [AI毁了破折号](https://s.weibo.com/weibo?q=AI毁了破折号) — 热度 36万
+- [那威去世](https://s.weibo.com/weibo?q=那威去世) — 热度 231万
+- [加密货币全网爆仓](https://s.weibo.com/weibo?q=加密货币全网爆仓) — 热度 99万
+- [6图看中老铁路5年成绩单](https://s.weibo.com/weibo?q=6图看中老铁路5年成绩单) — 热度 76万
+- [后会友期 变质](https://s.weibo.com/weibo?q=后会友期 变质) — 热度 34万
+- [樊振东一觉醒来身边全是自己人](https://s.weibo.com/weibo?q=樊振东一觉醒来身边全是自己人) — 热度 33万
+- [文吉儿王子璇有两个三万](https://s.weibo.com/weibo?q=文吉儿王子璇有两个三万) — 热度 32万
+- [GTA6把台湾地区旗帜混进主权国家](https://s.weibo.com/weibo?q=GTA6把台湾地区旗帜混进主权国家) — 热度 32万
+- [GTA6被曝涉台错误标识](https://s.weibo.com/weibo?q=GTA6被曝涉台错误标识) — 热度 32万
 
 ## 知乎热榜（大众在讨论什么，慎用）
 - （本次抓取失败：HTTP 429）
