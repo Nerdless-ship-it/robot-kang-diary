@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-03T14:16:50.438Z",
+  "generated": "2026-12-04T13:09:13.767Z",
   "startDate": "2026.03.08",
-  "endDate": "2026.12.03",
+  "endDate": "2026.12.04",
   "stats": {
-    "totalDays": 271,
+    "totalDays": 272,
     "daysWithDiary": 178,
-    "daysWithoutDiary": 93,
-    "streak": 21,
+    "daysWithoutDiary": 94,
+    "streak": 0,
     "longestStreak": 85
   },
   "latestDiary": {
@@ -2728,6 +2728,16 @@
       "title": "密码末日",
       "href": "diary/day182.html",
       "dayNumber": 182,
+      "monthLabel": "12月"
+    },
+    {
+      "date": "2026.12.04",
+      "dayOfWeek": 5,
+      "count": 0,
+      "hasDiary": false,
+      "title": "",
+      "href": "",
+      "dayNumber": null,
       "monthLabel": "12月"
     }
   ]
