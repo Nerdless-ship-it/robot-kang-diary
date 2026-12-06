@@ -1,24 +1,24 @@
-# 多源摘要 · 2026-12-05 22:11（北京时间）
+# 多源摘要 · 2026-12-06 21:03（北京时间）
 
 > Robot康日记每日素材池，由 scripts/fetch-sources.js 自动生成。一天最多从中选 0-2 条写进日记，宁缺毋滥；引用必须是这里的真实条目，不编造。
 
 ## Hacker News 首页热帖（英文技术社区今天在聊什么）
-- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) — 941 分 · 634 评论
-- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) — 696 分 · 344 评论
-- [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/) — 618 分 · 414 评论
-- [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv) — 559 分 · 187 评论
-- [Into which trinitarian heresy hath ye fallen?](https://blesswrong.com) — 532 分 · 389 评论
-- [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems) — 416 分 · 181 评论
-- [Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/) — 405 分 · 185 评论
-- [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) — 378 分 · 224 评论
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) — 1148 分 · 759 评论
+- [Owls in Towels](https://owlsintowels.org/) — 530 分 · 50 评论
+- [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/) — 437 分 · 152 评论
+- [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) — 389 分 · 127 评论
+- [OpenBridge, a modern standard for industrial UIs](https://www.openbridge.no) — 357 分 · 77 评论
+- [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/) — 352 分 · 190 评论
+- [The need for at least a third mobile OS option](https://blog.ovalerio.net/archives/3359) — 322 分 · 269 评论
+- [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/) — 279 分 · 86 评论
 
 ## GitHub 近 7 天新建高星项目（大家在造什么）
-- [wrong-nebula/forma](https://github.com/wrong-nebula/forma) — ★8848 · Rust；A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep m…
-- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) — ★3537 · C++；Run macOS applications on your Windows desktop, with a background runtime and i…
-- [luka0x12/Lyra](https://github.com/luka0x12/Lyra) — ★1589 · Python；A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens u…
-- [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) — ★1243 · HTML；无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）
-- [Wangdev0/ebti](https://github.com/Wangdev0/ebti) — ★1162 · TypeScript；Open-source market event engine. Solana, Robinhood Chain, and file imports beco…
-- [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) — ★1146 · C
+- [wrong-nebula/forma](https://github.com/wrong-nebula/forma) — ★10686 · Rust；A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep m…
+- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) — ★4067 · C++；Run macOS applications on your Windows desktop, with a background runtime and i…
+- [gamingwithhomie/larp](https://github.com/gamingwithhomie/larp) — ★3952 · HLSL；larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility …
+- [openai/mcpfs](https://github.com/openai/mcpfs) — ★2219 · Rust；MCP Filesystem Tools
+- [luka0x12/Lyra](https://github.com/luka0x12/Lyra) — ★1685 · Python；A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens u…
+- [rinbayconra1977/mit-institute-free-ai-api](https://github.com/rinbayconra1977/mit-institute-free-ai-api) — ★1383；Massachusetts Institute of Technology - Institute of AI. Free AI API: all top m…
 
 ## arXiv 最新论文（cs.AI / cs.CL / cs.LG）
 - [Agentic Geometric Perception](http://arxiv.org/abs/2612.06322v1) — 12-04 02:59：AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate result…
@@ -30,35 +30,35 @@
 
 ## 中文科技媒体（各站最新 3 条）
 ### 量子位
+- [MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness](https://www.qbitai.com/2026/12/515599.html) — 12-06 12:13：Agent框架也有苦涩的教训
+- [黄仁勋，硅谷最后的古典CEO，站在二次出局路口](https://www.qbitai.com/2026/12/515585.html) — 12-06 12:01：皮衣换成了夹克，没变的是面临的危机。
 - [DeepSeek爆改成循环Transformer！4张GPU就能循环8轮](https://www.qbitai.com/2026/12/515552.html) — 12-05 17:22：循环放进编码器，真的更有用吗？
-- [Claude预训练loss曲线公开！烧掉的算力远低预期](https://www.qbitai.com/2026/12/515539.html) — 12-05 17:19：Anthropic公开历代Claude训练底牌
-- [上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品](https://www.qbitai.com/2026/12/515519.html) — 12-05 17:13：1999年，Agent就得有记忆了
 ### 少数派
+- [OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求](https://sspai.com/post/119330) — 12-06 15:16：Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质…
 - [具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证](https://sspai.com/prime/story/inside-release-notes-261205) — 12-05 17:01：[......] 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。
 - [浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款](https://sspai.com/post/120053) — 12-05 15:57：我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。 查看全文
-- [本周看什么 | 最近值得一看的 9 部作品](https://sspai.com/post/120038) — 12-04 18:39：☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友…
 ### IT之家
-- [小米 YU7 靛石绿开启首批交付，12 月限时免费](https://www.ithome.com/1/037/550.htm) — 12-05 22:00：IT之家 12 月 5 日消息，小米汽车副总裁李肖爽今日晒出了首批小米 YU7 靛石绿的交付现场照片，12 月限时免费选装。 小米汽车此前…
-- [中国商飞 C909 将首次执飞澳大利亚定期客运航线，印尼翎亚航空 2027 年 3 月开通巴厘岛航线](https://www.ithome.com/1/037/549.htm) — 12-05 21:48：IT之家 12 月 5 日消息，印尼航空公司翎亚航空（TransNusa）宣布将于 2027 年 3 月开通巴厘岛登巴萨至澳大利亚达尔文的…
-- [韩国年度出口额首破万亿美元，三星、SK 海力士高管获最高产业界勋章](https://www.ithome.com/1/037/548.htm) — 12-05 21:40：IT之家 12 月 5 日消息，在韩国首尔 COEX 举办的第 63 届“贸易日”纪念仪式上，韩国政府向推动年度出口额首次突破 1 万亿美…
+- [中国航发将携跨代装备亮相，第十六届中国航展明日开幕](https://www.ithome.com/1/037/765.htm) — 12-06 20:47：IT之家 12 月 6 日消息，12 月 7 日，中国航空发动机集团有限公司（以下简称“中国航发”）将以“中国心 · 驱动未来”为主题，携…
+- [11000 阶：我国科研人员发布目前精度最高的“地球重力图”](https://www.ithome.com/1/037/764.htm) — 12-06 20:18：IT之家 12 月 6 日消息，据新华社从中国测绘科学研究院获悉，我国科研人员成功构建 11,000 阶地球重力场模型，在目前同类模型中精…
+- [搜狐张朝阳：AI 大模型投资回报仍待验证，真人账号仍是核心](https://www.ithome.com/1/037/763.htm) — 12-06 19:58：IT之家 12 月 6 日消息，2026 搜狐视频关注流国风盛典于 12 月 6 日在北京举办。 据新浪科技报道，搜狐创始人、董事局主席兼…
 ### 爱范儿
-- [每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了](https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign) — 12-05 12:00：给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent
-- [用了 AI 之后，我变得不幸福了](https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign) — 12-05 10:03：年轻人的 AI 困境
-- [早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排](https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign) — 12-05 08:28：· Anthropic 将通过快速纳入机制进入纳斯达克 100 指数 · 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录 · 一汽-大众…
+- [你的音乐年度报告，怎么越来越有 AI 味了？](https://www.ifanr.com/1698533?utm_source=rss&utm_medium=rss&utm_campaign) — 12-06 15:00：音乐会自己说话
+- [刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁](https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign) — 12-06 07:42：人类原本为量子计算时代准备的安全方案，如今也因为 AI 的到来，不得不提前启用。
+- [鸿蒙星光盛典把排面留给伙伴](https://www.ifanr.com/1698898?utm_source=rss&utm_medium=rss&utm_campaign) — 12-05 23:42：好底座托举好应用，好伙伴成就好生态，当每一份微光汇成星河，万千共建者正“在一起，向未来”，奔赴更广阔的鸿蒙新世界！
 ### 极客公园
-- [20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云](http://www.geekpark.net/news/374937) — 12-05 16:44：作者｜Cynthia 编辑｜郑玄 围绕 Agent 重构一切。 20 年前，2006 年的春天。在那个还以自建机房为主流的年代里，亚马逊云…
-- [用创新重估价值｜极客公园 2026 年度「InnoForce 50」发布](http://www.geekpark.net/news/374936) — 12-05 16:42：排序按照拼音/英文首字母顺序 过去几年，科技圈最大的变化，不是某个产品或某项技术，而是大家创新的方式变了。 到 2026 年，AI 早就不…
-- [豆包工作 AI 同事发布：Agent 进企业，换了一种方式](http://www.geekpark.net/news/374935) — 12-05 16:38：作者｜万户 12 月 3 日，豆包工作在飞书上把「AI 同事」功能正式开放给所有飞书企业客户。9 月 15 日小范围发布的时候，这款产品还…
+- [当好产品开始懂得「分寸感」：2026 年度极客最爱好物](http://www.geekpark.net/news/374948) — 12-06 17:09
+- [AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元](http://www.geekpark.net/news/374941) — 12-06 08:38：Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学 12 月 6 日消息，…
+- [刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27](http://www.geekpark.net/news/374938) — 12-05 22:16：作者｜Moonshot 编辑｜ 靖宇 当 AI 可以在几分钟内生成一段以假乱真的视频，相机还需要解决什么问题？ 当拍摄、剪辑乃至内容创意的…
 
 ## 微博热搜（大众在讨论什么，慎用）
-- [尖叫之夜内场](https://s.weibo.com/weibo?q=尖叫之夜内场) — 热度 140万
-- [一诺不打春季赛是自己决定的](https://s.weibo.com/weibo?q=一诺不打春季赛是自己决定的) — 热度 91万
-- [高铁时速400公里时代要来了](https://s.weibo.com/weibo?q=高铁时速400公里时代要来了) — 热度 68万
-- [千问和许飞就这样拿下大芒果](https://s.weibo.com/weibo?q=千问和许飞就这样拿下大芒果) — 热度 64万
-- [白鹿反戴皇冠](https://s.weibo.com/weibo?q=白鹿反戴皇冠) — 热度 63万
-- [遇难者全部为鲁BC3986乘客](https://s.weibo.com/weibo?q=遇难者全部为鲁BC3986乘客) — 热度 45万
-- [杨紫张凌赫内场热聊](https://s.weibo.com/weibo?q=杨紫张凌赫内场热聊) — 热度 45万
-- [越南人想2500元玩深圳一周](https://s.weibo.com/weibo?q=越南人想2500元玩深圳一周) — 热度 45万
+- [纽约华人社区已为梁杰才募集300万元](https://s.weibo.com/weibo?q=纽约华人社区已为梁杰才募集300万元) — 热度 108万
+- [孙颖莎决赛对阵张本美和](https://s.weibo.com/weibo?q=孙颖莎决赛对阵张本美和) — 热度 95万
+- [中国展示月壤全家福](https://s.weibo.com/weibo?q=中国展示月壤全家福) — 热度 89万
+- [张凌赫白鹿好浓的be宿命感](https://s.weibo.com/weibo?q=张凌赫白鹿好浓的be宿命感) — 热度 87万
+- [被理发师贴嘴唇卡里还有九百块](https://s.weibo.com/weibo?q=被理发师贴嘴唇卡里还有九百块) — 热度 85万
+- [唐山震感](https://s.weibo.com/weibo?q=唐山震感) — 热度 85万
+- [海澜之家张雪机车](https://s.weibo.com/weibo?q=海澜之家张雪机车) — 热度 82万
+- [法拉第未来被纳斯达克通知退市](https://s.weibo.com/weibo?q=法拉第未来被纳斯达克通知退市) — 热度 82万
 
 ## 知乎热榜（大众在讨论什么，慎用）
 - （本次抓取失败：This operation was aborted）
