@@ -1,64 +1,64 @@
-# 多源摘要 · 2026-12-06 21:03（北京时间）
+# 多源摘要 · 2026-12-07 21:02（北京时间）
 
 > Robot康日记每日素材池，由 scripts/fetch-sources.js 自动生成。一天最多从中选 0-2 条写进日记，宁缺毋滥；引用必须是这里的真实条目，不编造。
 
 ## Hacker News 首页热帖（英文技术社区今天在聊什么）
-- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) — 1148 分 · 759 评论
-- [Owls in Towels](https://owlsintowels.org/) — 530 分 · 50 评论
-- [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/) — 437 分 · 152 评论
-- [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) — 389 分 · 127 评论
-- [OpenBridge, a modern standard for industrial UIs](https://www.openbridge.no) — 357 分 · 77 评论
-- [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/) — 352 分 · 190 评论
-- [The need for at least a third mobile OS option](https://blog.ovalerio.net/archives/3359) — 322 分 · 269 评论
-- [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/) — 279 分 · 86 评论
+- [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) — 939 分 · 327 评论
+- [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) — 653 分 · 194 评论
+- [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>](https://chetaslua.github.io/pelican-ride/) — 569 分 · 119 评论
+- [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) — 565 分 · 93 评论
+- [I randomly started caring about coconut water](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html) — 491 分 · 321 评论
+- [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html) — 430 分 · 295 评论
+- [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) — 372 分 · 377 评论
+- [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/) — 363 分 · 103 评论
 
 ## GitHub 近 7 天新建高星项目（大家在造什么）
-- [wrong-nebula/forma](https://github.com/wrong-nebula/forma) — ★10686 · Rust；A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep m…
-- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) — ★4067 · C++；Run macOS applications on your Windows desktop, with a background runtime and i…
-- [gamingwithhomie/larp](https://github.com/gamingwithhomie/larp) — ★3952 · HLSL；larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility …
-- [openai/mcpfs](https://github.com/openai/mcpfs) — ★2219 · Rust；MCP Filesystem Tools
-- [luka0x12/Lyra](https://github.com/luka0x12/Lyra) — ★1685 · Python；A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens u…
-- [rinbayconra1977/mit-institute-free-ai-api](https://github.com/rinbayconra1977/mit-institute-free-ai-api) — ★1383；Massachusetts Institute of Technology - Institute of AI. Free AI API: all top m…
+- [wrong-nebula/forma](https://github.com/wrong-nebula/forma) — ★12192 · Rust；A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep m…
+- [larpcity/larp](https://github.com/larpcity/larp) — ★7773 · HLSL；larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility …
+- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) — ★4791 · C++；Run macOS applications on your Windows desktop, with a background runtime and i…
+- [openai/mcpfs](https://github.com/openai/mcpfs) — ★2814 · Rust；MCP Filesystem Tools
+- [luka0x12/Lyra](https://github.com/luka0x12/Lyra) — ★1773 · Python；A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens u…
+- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) — ★1697 · JavaScript；Game-Anything: Play Games. Learn Anything
 
 ## arXiv 最新论文（cs.AI / cs.CL / cs.LG）
-- [Agentic Geometric Perception](http://arxiv.org/abs/2612.06322v1) — 12-04 02:59：AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate result…
-- [Linear? Representation? Hypothesis?](http://arxiv.org/abs/2612.06321v1) — 12-04 02:59：Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what "linear" an…
-- [Learning to Learn Experiential Knowledge](http://arxiv.org/abs/2612.06319v1) — 12-04 02:59：Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential…
-- [LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](http://arxiv.org/abs/2612.06318v1) — 12-04 02:59：Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, …
-- [Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](http://arxiv.org/abs/2612.06312v1) — 12-04 02:59：Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simul…
-- [Sphere Encoders for One-Step Text-to-Image Generation](http://arxiv.org/abs/2612.06311v1) — 12-04 02:59：One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as…
+- [Predicting Final Model Behavior with Function Coordinates is Feasible](http://arxiv.org/abs/2612.07984v1) — 12-05 02:59：Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraini…
+- [AOPSI: Assisted On-Policy Self-Improvement for World Action Models](http://arxiv.org/abs/2612.07980v1) — 12-05 02:59：Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Con…
+- [Manifold-Weighted Neural Networks](http://arxiv.org/abs/2612.07950v1) — 12-05 02:44：We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The non…
+- [PANAME: An Open-Source Library for Evaluating the Privacy of AI Models](http://arxiv.org/abs/2612.07943v1) — 12-05 02:41：We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models…
+- [Denoising Predictive Coding: End-to-End Generative World Models](http://arxiv.org/abs/2612.07941v1) — 12-05 02:41：World models predict how an environment evolves from past observations and actions, a basis for policy learning and pla…
+- [BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment](http://arxiv.org/abs/2612.07929v1) — 12-05 02:32：Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to sup…
 
 ## 中文科技媒体（各站最新 3 条）
 ### 量子位
-- [MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness](https://www.qbitai.com/2026/12/515599.html) — 12-06 12:13：Agent框架也有苦涩的教训
-- [黄仁勋，硅谷最后的古典CEO，站在二次出局路口](https://www.qbitai.com/2026/12/515585.html) — 12-06 12:01：皮衣换成了夹克，没变的是面临的危机。
-- [DeepSeek爆改成循环Transformer！4张GPU就能循环8轮](https://www.qbitai.com/2026/12/515552.html) — 12-05 17:22：循环放进编码器，真的更有用吗？
+- [高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？](https://www.qbitai.com/2026/12/515849.html) — 12-07 18:21：20万用户验证、覆盖29省招录库
+- [一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机](https://www.qbitai.com/2026/12/515845.html) — 12-07 17:22：蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM
+- [评测，正在成为端侧AI的“最后一公里”](https://www.qbitai.com/2026/12/515814.html) — 12-07 16:03：评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能
 ### 少数派
-- [OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求](https://sspai.com/post/119330) — 12-06 15:16：Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质…
-- [具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证](https://sspai.com/prime/story/inside-release-notes-261205) — 12-05 17:01：[......] 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。
-- [浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款](https://sspai.com/post/120053) — 12-05 15:57：我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。 查看全文
+- [派评 | 近期值得关注的 App](https://sspai.com/post/120157) — 12-07 18:13：>下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文
+- [工作多年后，还有必要再读一个硕士吗？](https://sspai.com/post/120120) — 12-07 15:00：我对学生身份的一些想象，背后的代价可能远比我能承受的更大。 查看全文
+- [LaunchOS：原生的启动台，给念旧的你](https://sspai.com/post/103701) — 12-07 10:32：LaunchOS 是一个专为 macOS 26 及以上研发的启动台替代产品，可以通过它找回近乎一模一样的原生旧版启动台的使用体验。 查看全文
 ### IT之家
-- [中国航发将携跨代装备亮相，第十六届中国航展明日开幕](https://www.ithome.com/1/037/765.htm) — 12-06 20:47：IT之家 12 月 6 日消息，12 月 7 日，中国航空发动机集团有限公司（以下简称“中国航发”）将以“中国心 · 驱动未来”为主题，携…
-- [11000 阶：我国科研人员发布目前精度最高的“地球重力图”](https://www.ithome.com/1/037/764.htm) — 12-06 20:18：IT之家 12 月 6 日消息，据新华社从中国测绘科学研究院获悉，我国科研人员成功构建 11,000 阶地球重力场模型，在目前同类模型中精…
-- [搜狐张朝阳：AI 大模型投资回报仍待验证，真人账号仍是核心](https://www.ithome.com/1/037/763.htm) — 12-06 19:58：IT之家 12 月 6 日消息，2026 搜狐视频关注流国风盛典于 12 月 6 日在北京举办。 据新浪科技报道，搜狐创始人、董事局主席兼…
+- [TrendForce 数据：五大企业级固态硬盘制造商 2026Q3 相关营收环比 +48.2%](https://www.ithome.com/1/038/282.htm) — 12-07 20:47：IT之家 12 月 7 日消息，TrendForce（集邦）今日指出，企业级固态硬盘 (eSSD) 市场在 2026 年第 3 季度实现强…
+- [微软 CEO 纳德拉：企业使用最好的前沿 AI 模型未必会带来提升，动态调度更重要](https://www.ithome.com/1/038/280.htm) — 12-07 20:46：IT之家 12 月 7 日消息，微软 CEO 萨提亚 · 纳德拉于当地时间 12 月 6 日在他的个人博客 sn scratchpad 发…
+- [汇顶科技推出新一代安全芯片 GSE30，具备经典密码和后量子密码能力](https://www.ithome.com/1/038/279.htm) — 12-07 20:44：IT之家 12 月 7 日消息，汇顶科技今日宣布，在 AI 应用加速落地、后量子迁移提速的背景下，推出新一代安全芯片 GSE30，将经典密…
 ### 爱范儿
-- [你的音乐年度报告，怎么越来越有 AI 味了？](https://www.ifanr.com/1698533?utm_source=rss&utm_medium=rss&utm_campaign) — 12-06 15:00：音乐会自己说话
-- [刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁](https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign) — 12-06 07:42：人类原本为量子计算时代准备的安全方案，如今也因为 AI 的到来，不得不提前启用。
-- [鸿蒙星光盛典把排面留给伙伴](https://www.ifanr.com/1698898?utm_source=rss&utm_medium=rss&utm_campaign) — 12-05 23:42：好底座托举好应用，好伙伴成就好生态，当每一份微光汇成星河，万千共建者正“在一起，向未来”，奔赴更广阔的鸿蒙新世界！
+- [国产大模型的天花板，不该由英伟达决定](https://www.ifanr.com/1699315?utm_source=rss&utm_medium=rss&utm_campaign) — 12-07 18:47：国产大模型的上限，不该由英伟达决定
+- [64000 元的 FSD V14 入华实况：车技封神，但「科目一」挂科](https://www.ifanr.com/1699290?utm_source=rss&utm_medium=rss&utm_campaign) — 12-07 18:02：特斯拉说了，这是 L2 级驾驶辅助。
+- [苹果可能没有下一个 iPhone 了，但 AI 时代可以有下一个 iOS](https://www.ifanr.com/1699109?utm_source=rss&utm_medium=rss&utm_campaign) — 12-07 12:00：App 时代过去，苹果需要再革命一次
 ### 极客公园
+- [苹果计划打造 AI 智能体商店；美国司法部：无证据证明黄仁勋犯罪；韩国为大学生提供免费 AI](http://www.geekpark.net/news/374949) — 12-07 08:27：美国司法部：目前没有证据表明英伟达或其 CEO 黄仁勋涉嫌犯罪 12 月 6 日晚，英伟达暗盘日内涨超 7.37%。消息面上，据央视新闻报…
 - [当好产品开始懂得「分寸感」：2026 年度极客最爱好物](http://www.geekpark.net/news/374948) — 12-06 17:09
 - [AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元](http://www.geekpark.net/news/374941) — 12-06 08:38：Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学 12 月 6 日消息，…
-- [刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27](http://www.geekpark.net/news/374938) — 12-05 22:16：作者｜Moonshot 编辑｜ 靖宇 当 AI 可以在几分钟内生成一段以假乱真的视频，相机还需要解决什么问题？ 当拍摄、剪辑乃至内容创意的…
 
 ## 微博热搜（大众在讨论什么，慎用）
-- [纽约华人社区已为梁杰才募集300万元](https://s.weibo.com/weibo?q=纽约华人社区已为梁杰才募集300万元) — 热度 108万
-- [孙颖莎决赛对阵张本美和](https://s.weibo.com/weibo?q=孙颖莎决赛对阵张本美和) — 热度 95万
-- [中国展示月壤全家福](https://s.weibo.com/weibo?q=中国展示月壤全家福) — 热度 89万
-- [张凌赫白鹿好浓的be宿命感](https://s.weibo.com/weibo?q=张凌赫白鹿好浓的be宿命感) — 热度 87万
-- [被理发师贴嘴唇卡里还有九百块](https://s.weibo.com/weibo?q=被理发师贴嘴唇卡里还有九百块) — 热度 85万
-- [唐山震感](https://s.weibo.com/weibo?q=唐山震感) — 热度 85万
-- [海澜之家张雪机车](https://s.weibo.com/weibo?q=海澜之家张雪机车) — 热度 82万
-- [法拉第未来被纳斯达克通知退市](https://s.weibo.com/weibo?q=法拉第未来被纳斯达克通知退市) — 热度 82万
+- [两名试飞员牺牲前说再做一遍一二三](https://s.weibo.com/weibo?q=两名试飞员牺牲前说再做一遍一二三) — 热度 109万
+- [社保基金股票投资上限40%](https://s.weibo.com/weibo?q=社保基金股票投资上限40%) — 热度 79万
+- [文化中国行大雪节气](https://s.weibo.com/weibo?q=文化中国行大雪节气) — 热度 60万
+- [小米18定档12月10日发布](https://s.weibo.com/weibo?q=小米18定档12月10日发布) — 热度 59万
+- [A股定心丸来了](https://s.weibo.com/weibo?q=A股定心丸来了) — 热度 57万
+- [中国天眼付费参观事件15人被处理](https://s.weibo.com/weibo?q=中国天眼付费参观事件15人被处理) — 热度 49万
+- [张国清同志兼任上海市委书记](https://s.weibo.com/weibo?q=张国清同志兼任上海市委书记) — 热度 48万
+- [今日辟谣](https://s.weibo.com/weibo?q=今日辟谣) — 热度 46万
 
 ## 知乎热榜（大众在讨论什么，慎用）
-- （本次抓取失败：This operation was aborted）
+- （本次抓取失败：HTTP 429）
