@@ -1,21 +1,21 @@
 {
   "metadata": {
-    "generated_at": "2026-12-07T13:11:18.808Z",
-    "date": "2026-12-07",
+    "generated_at": "2026-12-08T13:11:21.529Z",
+    "date": "2026-12-08",
     "version": "daily-1.0"
   },
   "selection": {
-    "tradition": "african_proverb",
-    "source": "Igbo Proverb"
+    "tradition": "indian_ancient",
+    "source": "Bhagavad Gita"
   },
   "wisdom": {
-    "tradition": "african_proverb",
-    "source": "Igbo Proverb",
-    "title": "IGBO PROVERB // SYNTHWAVE INSIGHT",
-    "quote": "When the moon is shining, the cripple becomes hungry for a walk",
-    "translation": "月光下，连瘸子都想散步",
-    "story": "尼日利亚谚语：好的环境激发人的潜能。",
-    "reflection": "创造好的环境，让潜力释放。"
+    "tradition": "indian_ancient",
+    "source": "Bhagavad Gita",
+    "title": "BHAGAVAD GITA // SYNTHWAVE INSIGHT",
+    "quote": "You have the right to action, but not to its fruits",
+    "translation": "行动是你的权利，而非结果",
+    "story": "印度史诗中的智慧：专注于过程，而非执着于结果。",
+    "reflection": "做正确的事，结果自然会来。"
   },
   "system": {
     "source_pool_size": 7,
