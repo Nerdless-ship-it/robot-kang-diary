@@ -1,64 +1,64 @@
-# 多源摘要 · 2026-12-08 21:02（北京时间）
+# 多源摘要 · 2026-12-10 22:28（北京时间）
 
 > Robot康日记每日素材池，由 scripts/fetch-sources.js 自动生成。一天最多从中选 0-2 条写进日记，宁缺毋滥；引用必须是这里的真实条目，不编造。
 
 ## Hacker News 首页热帖（英文技术社区今天在聊什么）
-- [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) — 1115 分 · 128 评论
-- [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973) — 797 分 · 687 评论
-- [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) — 660 分 · 152 评论
-- [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617) — 610 分 · 93 评论
-- [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/) — 600 分 · 323 评论
-- [No Internet, No Problem: LoRa for an Off-Grid Alpine Hut](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/) — 576 分 · 187 评论
-- [Critical Vulnerability Chain in TeamViewer Clients](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/) — 560 分 · 151 评论
-- [Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures](https://twitter.com/__alpoge__/status/2130080183470411888) — 407 分 · 351 评论
+- [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) — 1197 分 · 486 评论
+- [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/) — 1012 分 · 188 评论
+- [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/) — 671 分 · 316 评论
+- [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/) — 573 分 · 185 评论
+- [Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/) — 553 分 · 324 评论
+- [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/) — 501 分 · 237 评论
+- [Run iOS 27 as an App on Android](https://github.com/tiann/iDroid) — 384 分 · 132 评论
+- [Danish nonprofit Facebook alternative passed its two-year user goal in two days](https://maccus.fr/en/theta-danish-social-network/) — 364 分 · 175 评论
 
 ## GitHub 近 7 天新建高星项目（大家在造什么）
-- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) — ★13464 · Rust；A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep m…
-- [larpcity/larp](https://github.com/larpcity/larp) — ★10744 · HLSL；larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility …
-- [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) — ★5504 · C++；Run macOS applications on your Windows desktop, with a background runtime and i…
-- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) — ★3245 · JavaScript；Game-Anything: Play Games. Learn Anything
-- [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) — ★2155 · C++
-- [luka0x12/Lyra](https://github.com/luka0x12/Lyra) — ★1855 · Python；A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens u…
+- [larpcity/larp](https://github.com/larpcity/larp) — ★15238 · HLSL；larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility …
+- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) — ★5623 · JavaScript；Game-Anything: Play Games. Learn Anything
+- [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) — ★4130 · Python；Curated list of awesome Claude trading resources.
+- [tiann/iDroid](https://github.com/tiann/iDroid) — ★3804 · C++；Open an app. You're in iOS.
+- [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) — ★2806 · C++
+- [Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron) — ★2692 · Python
 
 ## arXiv 最新论文（cs.AI / cs.CL / cs.LG）
-- [EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders](http://arxiv.org/abs/2612.11716v1) — 12-08 02:59：Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-fac…
-- [PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction](http://arxiv.org/abs/2612.11717v1) — 12-08 02:59：On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D r…
-- [Action Decision Models for Computer Use](http://arxiv.org/abs/2612.11711v1) — 12-08 02:59：Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models…
-- [How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies](http://arxiv.org/abs/2612.11710v1) — 12-08 02:59：Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and comb…
-- [Data-Aware Inductive Miner (Extended Version)](http://arxiv.org/abs/2612.11704v1) — 12-08 02:58：Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planni…
-- [Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own](http://arxiv.org/abs/2612.11691v1) — 12-08 02:54：When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer l…
+- [Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers](http://arxiv.org/abs/2612.15491v1) — 12-10 02:59：Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two t…
+- [On the science of autonomous research and discovery I](http://arxiv.org/abs/2612.15488v1) — 12-10 02:59：We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system o…
+- [AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim](http://arxiv.org/abs/2612.15487v1) — 12-10 02:58：Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promisin…
+- [CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies](http://arxiv.org/abs/2612.15475v1) — 12-10 02:54：As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing envir…
+- [Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](http://arxiv.org/abs/2612.15470v1) — 12-10 02:51：Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to un…
+- [MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](http://arxiv.org/abs/2612.15467v1) — 12-10 02:50：Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-…
 
 ## 中文科技媒体（各站最新 3 条）
 ### 量子位
-- [倒计时1天！明天一起MEET2027！](https://www.qbitai.com/2026/12/515992.html) — 12-08 18:33：就在明天，不见不散！
-- [芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件](https://www.qbitai.com/2026/12/515980.html) — 12-08 16:12：守护从终端到边缘的核心数据资产
-- [GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了](https://www.qbitai.com/2026/12/515954.html) — 12-08 13:59：87美元搓出复杂3D大作
+- [国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！](https://www.qbitai.com/2026/12/516225.html) — 12-09 23:49：高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。
+- [抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒](https://www.qbitai.com/2026/12/516214.html) — 12-09 23:22：白菜价满血MiniMax H3
+- [AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027](https://www.qbitai.com/2026/12/516191.html) — 12-09 18:24：技术闭环始终取决于核心业务场景。
 ### 少数派
-- [社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票](https://sspai.com/post/120201) — 12-08 17:00：除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此…
-- [我的 2026 年度好物](https://sspai.com/post/120162) — 12-08 15:21：完美的商品并不存在。 查看全文
-- [论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南](https://sspai.com/post/120065) — 12-08 11:09：Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质…
+- [一日一技｜借 ESP8266 实现 NAS 远程开机](https://sspai.com/post/117393) — 12-10 14:10：用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。 查看全文
+- [冬天也不用裹成球，这是你需要了解的冬季穿衣指南](https://sspai.com/post/93614) — 12-10 11:32：你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。 查看全文
+- [派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等](https://sspai.com/post/120288) — 12-10 08:15：字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。 查看全文
 ### IT之家
-- [微软服务故障导致用户转向开源办公软件项目，LibreOffice 11 月下载量与捐款数双创新高](https://www.ithome.com/1/038/897.htm) — 12-08 20:51：IT之家 12 月 8 日消息，文档基金会现已公布了开源办公软件 LibreOffice 项目 2026 年 11 月的下载量和捐款数据。…
-- [拿下又一“全球首次”成就：能量奇点洪荒 70 实现千万度、超万秒等离子体稳态运行](https://www.ithome.com/1/038/896.htm) — 12-08 20:47：IT之家 12 月 8 日消息，能量奇点官方今日宣布，全球首台全高温超导托卡马克洪荒 70 近日取得重大实验进展， 成功实现 1000 万…
-- [因数据中心服务商遭黑客入侵，Cygames 旗下《赛马娘》《碧蓝幻想》《公主连结！Re:Dive》多款游戏停服维护](https://www.ithome.com/1/038/895.htm) — 12-08 20:35：IT之家 12 月 8 日消息，据外媒 ITMedia 报道，日本游戏开发商 Cygames 旗下多款游戏自 12 月 7 日中午起陆续进…
+- [索尼联合 MOZA，推出首批 PlayStation 官方授权赛车模拟器产品](https://www.ithome.com/1/040/174.htm) — 12-10 22:18：IT之家 12 月 10 日消息，MOZA 现已联合索尼，推出首批 PlayStation 官方授权赛车模拟器产品。本次新品包括 MOZA…
+- [北汽新能源：享界 G9 成交均价超 50 万元，Ultra / Ultra+ 高配版本占比达九成](https://www.ithome.com/1/040/173.htm) — 12-10 22:18：IT之家 12 月 10 日消息，本月 8 日，享界汽车宣布：鸿蒙智行首款科技豪华硬派 SUV—— 享界 G9 的累计交付量突破 10,0…
+- [2399 元汉王 M6 Pro 录写本发售：6 英寸 300PPI 墨水屏、支持语音转写](https://www.ithome.com/1/040/172.htm) — 12-10 22:15：IT之家 12 月 10 日消息，汉王录写本 M6 Pro 今日 20:00 正式发售，定价为 2399 元。 京东 汉王（Hanvon）…
 ### 爱范儿
-- [影石终于想明白了，自拍屏该怎么做](https://www.ifanr.com/1699662?utm_source=rss&utm_medium=rss&utm_campaign) — 12-08 20:24：影石巧妙地把自拍屏、自拍杆、补光灯、手机支架和遥控器折叠在了一起。即便不拍照，它也能充当手机支架和磁吸卡包。既然用户愿意为自拍多带一件装备…
-- [首发实测：最有「活人感」的数字人来了，复联 5 上映前，我跟「雷神索尔」聊了聊育儿经](https://www.ifanr.com/1699618?utm_source=rss&utm_medium=rss&utm_campaign) — 12-08 19:21：今天，生数科技的实时视频模型 Vidu S 短时间内迎来了第三次迭代。
-- [LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流](https://www.ifanr.com/1699511?utm_source=rss&utm_medium=rss&utm_campaign) — 12-08 10:34：让好想法不再「倒」在开机前
+- [5499 元起，小米 18 标准版来了：双 2 亿影像下放，电池比 Pro 还大](https://www.ifanr.com/1700258?utm_source=rss&utm_medium=rss&utm_campaign) — 12-10 21:27：「标准版 Pro」
+- [3.2 秒破百！奔驰推出纯电 AMG C 53，起售价 8 万欧元](https://www.ifanr.com/1700223?utm_source=rss&utm_medium=rss&utm_campaign) — 12-10 18:28：不像 AMG，却又很 AMG。
+- [前 iOS 灵魂设计师，正在为 AI 重新发明手机](https://www.ifanr.com/1700177?utm_source=rss&utm_medium=rss&utm_campaign) — 12-10 16:32：先造一颗恒星，再造一群行星
 ### 极客公园
-- [SpaceX 特斯拉合并终止，股价下跌；英伟达微软 OpenAI 建智能体互通联盟；漫威：「复联 5」未用 AI｜极客早知道](http://www.geekpark.net/news/375031) — 12-08 08:41：特斯拉与 SpaceX 终止合并评估，盘前跌超 10% SpaceX 在提交给美国证券交易委员会的文件中披露，董事会特别委员会此前曾评估与…
-- [2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了](http://www.geekpark.net/news/375030) — 12-08 01:43：作者｜Cynthia 编辑｜郑玄 就在前不久，我们编辑部拿到了 MiniMax 一款 内部代号 M78 的模型测试名额。 几轮实测下来，我…
-- [国产大模型，出了一口恶气](http://www.geekpark.net/news/375027) — 12-07 22:19：作者｜宇航猿 编辑｜靖宇 刚刚过去的 11 月底，中国大模型圈子里弥漫着一股低气压。 一头是海外巨头收紧了反蒸馏防线。10 月中旬，Ant…
+- [字节、阿里、Sand.ai，AI 视频打响新一轮商业化战争](http://www.geekpark.net/news/375235) — 12-10 21:03：作者｜Moonshot 编辑｜郑玄 在通用大模型领域，OpenAI、Anthropic 和 Google（OAG）常被称为全球大模型的「御…
+- [70 亿美元估值，一年半翻 10 倍，这家公司要做给 Agent 做「谷歌」](http://www.geekpark.net/news/375233) — 12-10 20:18：作者｜Wildcard 编辑｜靖宇 为验证一家刚拿到天价融资的初创公司到底有什么壁垒，我在终端里花五分钱跑了一次接口请求。 输入一长串自然…
+- [当 Agent 开始自己查数据，亚马逊押注了一只「鸭子」](http://www.geekpark.net/news/375231) — 12-10 19:24：今年的 AWS re:Invent 上，风头最盛的明星之一，是一只「鸭子」——开源数据库 DuckDB。 在数据分析师和开发者圈子里，它早…
 
 ## 微博热搜（大众在讨论什么，慎用）
-- [谷爱凌声援梁杰财](https://s.weibo.com/weibo?q=谷爱凌声援梁杰财) — 热度 506万
-- [腾讯音乐被曝流失6400万月活](https://s.weibo.com/weibo?q=腾讯音乐被曝流失6400万月活) — 热度 157万
-- [中国外贸彰显制造业大国硬核实力](https://s.weibo.com/weibo?q=中国外贸彰显制造业大国硬核实力) — 热度 128万
-- [鸿星尔克重新定义零重力跑鞋](https://s.weibo.com/weibo?q=鸿星尔克重新定义零重力跑鞋) — 热度 126万
-- [黑人法官宽慰梁杰财案嫌犯被要求撤职](https://s.weibo.com/weibo?q=黑人法官宽慰梁杰财案嫌犯被要求撤职) — 热度 115万
-- [轩染 退役](https://s.weibo.com/weibo?q=轩染 退役) — 热度 68万
-- [华人厨师纽约遇害案引关注](https://s.weibo.com/weibo?q=华人厨师纽约遇害案引关注) — 热度 57万
-- [有华人因为梁杰财发声而丢掉工作了](https://s.weibo.com/weibo?q=有华人因为梁杰财发声而丢掉工作了) — 热度 44万
+- [夫妻长期凌晨1点睡觉先后患癌](https://s.weibo.com/weibo?q=夫妻长期凌晨1点睡觉先后患癌) — 热度 138万
+- [适当提高退休人员基本养老金](https://s.weibo.com/weibo?q=适当提高退休人员基本养老金) — 热度 122万
+- [中国小镇遥控器硬控全球市场](https://s.weibo.com/weibo?q=中国小镇遥控器硬控全球市场) — 热度 69万
+- [京东年度金榜](https://s.weibo.com/weibo?q=京东年度金榜) — 热度 58万
+- [张萌质问马天宇为什么和公司艺人泄密](https://s.weibo.com/weibo?q=张萌质问马天宇为什么和公司艺人泄密) — 热度 54万
+- [不能通过解聘老师来平息事端](https://s.weibo.com/weibo?q=不能通过解聘老师来平息事端) — 热度 51万
+- [许飞承认王牌事件自己有主动性](https://s.weibo.com/weibo?q=许飞承认王牌事件自己有主动性) — 热度 49万
+- [穆祉丞脆升升全球品牌代言人](https://s.weibo.com/weibo?q=穆祉丞脆升升全球品牌代言人) — 热度 49万
 
 ## 知乎热榜（大众在讨论什么，慎用）
-- （本次抓取失败：HTTP 429）
+- （本次抓取失败：This operation was aborted）
