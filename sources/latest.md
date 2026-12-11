@@ -1,64 +1,61 @@
-# 多源摘要 · 2026-12-10 22:28（北京时间）
+# 多源摘要 · 2026-12-11 21:01（北京时间）
 
 > Robot康日记每日素材池，由 scripts/fetch-sources.js 自动生成。一天最多从中选 0-2 条写进日记，宁缺毋滥；引用必须是这里的真实条目，不编造。
 
 ## Hacker News 首页热帖（英文技术社区今天在聊什么）
-- [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) — 1197 分 · 486 评论
-- [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/) — 1012 分 · 188 评论
-- [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/) — 671 分 · 316 评论
-- [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/) — 573 分 · 185 评论
-- [Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/) — 553 分 · 324 评论
-- [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/) — 501 分 · 237 评论
-- [Run iOS 27 as an App on Android](https://github.com/tiann/iDroid) — 384 分 · 132 评论
-- [Danish nonprofit Facebook alternative passed its two-year user goal in two days](https://maccus.fr/en/theta-danish-social-network/) — 364 分 · 175 评论
+- [Evangelion UI](https://www.ff.bio/ui/evangelion) — 843 分 · 148 评论
+- [US govt and frontier AI labs plotting to kill off open-weight AI models?](https://twitter.com/franzbruckhoff/status/2130839147124519241) — 706 分 · 370 评论
+- [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) — 683 分 · 372 评论
+- [Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html) — 666 分 · 220 评论
+- [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) — 615 分 · 121 评论
+- [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) — 534 分 · 281 评论
+- [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/) — 473 分 · 449 评论
+- [Grafana introduces open-weight models for Observability](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/) — 308 分 · 26 评论
 
 ## GitHub 近 7 天新建高星项目（大家在造什么）
-- [larpcity/larp](https://github.com/larpcity/larp) — ★15238 · HLSL；larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility …
-- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) — ★5623 · JavaScript；Game-Anything: Play Games. Learn Anything
-- [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) — ★4130 · Python；Curated list of awesome Claude trading resources.
-- [tiann/iDroid](https://github.com/tiann/iDroid) — ★3804 · C++；Open an app. You're in iOS.
-- [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) — ★2806 · C++
-- [Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron) — ★2692 · Python
+- [larpcity/larp](https://github.com/larpcity/larp) — ★15888 · HLSL；LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp
+- [tiann/iDroid](https://github.com/tiann/iDroid) — ★6784 · C++；Open an app. You're in iOS.
+- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) — ★6082 · JavaScript；Game-Anything: Play Games. Learn Anything
+- [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) — ★4289 · Python；Curated list of awesome Claude trading resources.
+- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) — ★3365 · Python；Your own uncensored AI on your computer or phone. One command checks your devic…
+- [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) — ★3171 · Python；The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python f…
 
 ## arXiv 最新论文（cs.AI / cs.CL / cs.LG）
-- [Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers](http://arxiv.org/abs/2612.15491v1) — 12-10 02:59：Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two t…
-- [On the science of autonomous research and discovery I](http://arxiv.org/abs/2612.15488v1) — 12-10 02:59：We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system o…
-- [AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim](http://arxiv.org/abs/2612.15487v1) — 12-10 02:58：Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promisin…
-- [CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies](http://arxiv.org/abs/2612.15475v1) — 12-10 02:54：As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing envir…
-- [Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](http://arxiv.org/abs/2612.15470v1) — 12-10 02:51：Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to un…
-- [MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](http://arxiv.org/abs/2612.15467v1) — 12-10 02:50：Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-…
+- [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](http://arxiv.org/abs/2612.17347v1) — 12-11 02:59：Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answer…
+- [SoPhy: Physically Plausible Video Generation via Self-Distillation](http://arxiv.org/abs/2612.17344v1) — 12-11 02:59：Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible mot…
+- [Learning Electron Densities for Quantum-Informed Modeling of Biological Systems](http://arxiv.org/abs/2612.17340v1) — 12-11 02:59：All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting t…
+- [Agentic Video Motion Editing with Point Tracks](http://arxiv.org/abs/2612.17336v1) — 12-11 02:59：Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should …
+- [Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](http://arxiv.org/abs/2612.17333v1) — 12-11 02:59：AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) fro…
+- [Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans](http://arxiv.org/abs/2612.17326v1) — 12-11 02:58：Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other…
 
 ## 中文科技媒体（各站最新 3 条）
 ### 量子位
-- [国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！](https://www.qbitai.com/2026/12/516225.html) — 12-09 23:49：高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。
-- [抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒](https://www.qbitai.com/2026/12/516214.html) — 12-09 23:22：白菜价满血MiniMax H3
-- [AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027](https://www.qbitai.com/2026/12/516191.html) — 12-09 18:24：技术闭环始终取决于核心业务场景。
+- [21位AI一线大牛在北京分享的年度认知，已被300万人围观](https://www.qbitai.com/2026/12/516410.html) — 12-10 18:39：激辩Agent时代
+- [突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了](https://www.qbitai.com/2026/12/516403.html) — 12-10 17:09：奖金和新股票也暂停了
+- [四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2](https://www.qbitai.com/2026/12/516393.html) — 12-10 16:54：触觉训练数据暴涨近10倍
 ### 少数派
-- [一日一技｜借 ESP8266 实现 NAS 远程开机](https://sspai.com/post/117393) — 12-10 14:10：用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。 查看全文
-- [冬天也不用裹成球，这是你需要了解的冬季穿衣指南](https://sspai.com/post/93614) — 12-10 11:32：你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。 查看全文
-- [派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等](https://sspai.com/post/120288) — 12-10 08:15：字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。 查看全文
+- [本周看什么 | 最近值得一看的 11 部作品](https://sspai.com/post/120420) — 12-11 18:43：☕️TL;DR近期佳作推荐：[韩剧]第二个信号、[电影]目击者约瑟芬、[电影]悲惨世界、[英剧]斯特莱克探案集：奔跑的坟墓、[美剧]伦敦只…
+- [Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案](https://sspai.com/post/84834) — 12-11 15:00：Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质…
+- [AI 时代，孩子还需要培养阅读能力吗？](https://sspai.com/post/118462) — 12-11 10:45：人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。 查看全文
 ### IT之家
-- [索尼联合 MOZA，推出首批 PlayStation 官方授权赛车模拟器产品](https://www.ithome.com/1/040/174.htm) — 12-10 22:18：IT之家 12 月 10 日消息，MOZA 现已联合索尼，推出首批 PlayStation 官方授权赛车模拟器产品。本次新品包括 MOZA…
-- [北汽新能源：享界 G9 成交均价超 50 万元，Ultra / Ultra+ 高配版本占比达九成](https://www.ithome.com/1/040/173.htm) — 12-10 22:18：IT之家 12 月 10 日消息，本月 8 日，享界汽车宣布：鸿蒙智行首款科技豪华硬派 SUV—— 享界 G9 的累计交付量突破 10,0…
-- [2399 元汉王 M6 Pro 录写本发售：6 英寸 300PPI 墨水屏、支持语音转写](https://www.ithome.com/1/040/172.htm) — 12-10 22:15：IT之家 12 月 10 日消息，汉王录写本 M6 Pro 今日 20:00 正式发售，定价为 2399 元。 京东 汉王（Hanvon）…
+- [雷鸟 iO+ AI 智能眼镜亮相：首发第四代彩色光学系统，全新空间景深](https://www.ithome.com/1/040/750.htm) — 12-11 20:48：IT之家 12 月 11 日消息，雷鸟 iO+ AI 智能眼镜今日在技术发布会上亮相，将于春季正式发布。 雷鸟 iO+ 宣称首次在彩色 A…
+- [贾跃亭旗下 FFR 交付首台工业人形机器人，All New Futurist Ultra 标价 12.99 万美元](https://www.ithome.com/1/040/749.htm) — 12-11 20:46：IT之家 12 月 11 日消息，贾跃亭担任 CEO 的 FF EAI Robotics Ecosystem（FFR）宣布，已向美国工业设…
+- [消息称快手可灵 AI 全新 4.5 preview 模型已启动超前内测，支持 45 秒画面内容直出](https://www.ithome.com/1/040/748.htm) — 12-11 20:40：IT之家 12 月 11 日消息，据《科创板日报》今日报道，可灵 AI 全新 4.5 preview 模型已启动超前内测，或将于近期正式上…
 ### 爱范儿
-- [5499 元起，小米 18 标准版来了：双 2 亿影像下放，电池比 Pro 还大](https://www.ifanr.com/1700258?utm_source=rss&utm_medium=rss&utm_campaign) — 12-10 21:27：「标准版 Pro」
-- [3.2 秒破百！奔驰推出纯电 AMG C 53，起售价 8 万欧元](https://www.ifanr.com/1700223?utm_source=rss&utm_medium=rss&utm_campaign) — 12-10 18:28：不像 AMG，却又很 AMG。
-- [前 iOS 灵魂设计师，正在为 AI 重新发明手机](https://www.ifanr.com/1700177?utm_source=rss&utm_medium=rss&utm_campaign) — 12-10 16:32：先造一颗恒星，再造一群行星
-### 极客公园
-- [字节、阿里、Sand.ai，AI 视频打响新一轮商业化战争](http://www.geekpark.net/news/375235) — 12-10 21:03：作者｜Moonshot 编辑｜郑玄 在通用大模型领域，OpenAI、Anthropic 和 Google（OAG）常被称为全球大模型的「御…
-- [70 亿美元估值，一年半翻 10 倍，这家公司要做给 Agent 做「谷歌」](http://www.geekpark.net/news/375233) — 12-10 20:18：作者｜Wildcard 编辑｜靖宇 为验证一家刚拿到天价融资的初创公司到底有什么壁垒，我在终端里花五分钱跑了一次接口请求。 输入一长串自然…
-- [当 Agent 开始自己查数据，亚马逊押注了一只「鸭子」](http://www.geekpark.net/news/375231) — 12-10 19:24：今年的 AWS re:Invent 上，风头最盛的明星之一，是一只「鸭子」——开源数据库 DuckDB。 在数据分析师和开发者圈子里，它早…
+- [老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机](https://www.ifanr.com/1700537?utm_source=rss&utm_medium=rss&utm_campaign) — 12-11 18:00：至少这一次，我们可以把繁琐的团建方案交给 AI，腾出时间，安心抬头看一场航展。
+- [Claude 之父卷入「窃书」丑闻，柯达却想给人类文明留份「底稿」](https://www.ifanr.com/1700605?utm_source=rss&utm_medium=rss&utm_campaign) — 12-11 16:56：我们总要为后人留下一条能够溯流而上的路。
+- [把六个座位换成六个气缸，宝马 M240i 才是「理想的家」](https://www.ifanr.com/1700562?utm_source=rss&utm_medium=rss&utm_campaign) — 12-11 16:24：汽车市场也需要一台「理光 GR」。
+### 极客公园（本次抓取失败：This operation was aborted）
 
 ## 微博热搜（大众在讨论什么，慎用）
-- [夫妻长期凌晨1点睡觉先后患癌](https://s.weibo.com/weibo?q=夫妻长期凌晨1点睡觉先后患癌) — 热度 138万
-- [适当提高退休人员基本养老金](https://s.weibo.com/weibo?q=适当提高退休人员基本养老金) — 热度 122万
-- [中国小镇遥控器硬控全球市场](https://s.weibo.com/weibo?q=中国小镇遥控器硬控全球市场) — 热度 69万
-- [京东年度金榜](https://s.weibo.com/weibo?q=京东年度金榜) — 热度 58万
-- [张萌质问马天宇为什么和公司艺人泄密](https://s.weibo.com/weibo?q=张萌质问马天宇为什么和公司艺人泄密) — 热度 54万
-- [不能通过解聘老师来平息事端](https://s.weibo.com/weibo?q=不能通过解聘老师来平息事端) — 热度 51万
-- [许飞承认王牌事件自己有主动性](https://s.weibo.com/weibo?q=许飞承认王牌事件自己有主动性) — 热度 49万
-- [穆祉丞脆升升全球品牌代言人](https://s.weibo.com/weibo?q=穆祉丞脆升升全球品牌代言人) — 热度 49万
+- [浙江大姐在巴基斯坦18年每天后悔](https://s.weibo.com/weibo?q=浙江大姐在巴基斯坦18年每天后悔) — 热度 110万
+- [童家堡](https://s.weibo.com/weibo?q=童家堡) — 热度 101万
+- [一文速览中央经济工作会议要点](https://s.weibo.com/weibo?q=一文速览中央经济工作会议要点) — 热度 63万
+- [微博星竞巅峰之夜浙江站](https://s.weibo.com/weibo?q=微博星竞巅峰之夜浙江站) — 热度 60万
+- [云初令热度](https://s.weibo.com/weibo?q=云初令热度) — 热度 34万
+- [王晓东被双开](https://s.weibo.com/weibo?q=王晓东被双开) — 热度 25万
+- [声生不息全员串许飞](https://s.weibo.com/weibo?q=声生不息全员串许飞) — 热度 25万
+- [全线控三激光全新智己LS9开售](https://s.weibo.com/weibo?q=全线控三激光全新智己LS9开售) — 热度 25万
 
 ## 知乎热榜（大众在讨论什么，慎用）
-- （本次抓取失败：This operation was aborted）
+- （本次抓取失败：HTTP 429）

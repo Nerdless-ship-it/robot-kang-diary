@@ -1,21 +1,21 @@
 {
   "metadata": {
-    "generated_at": "2026-12-10T14:33:26.846Z",
-    "date": "2026-12-10",
+    "generated_at": "2026-12-11T13:50:11.994Z",
+    "date": "2026-12-11",
     "version": "daily-1.0"
   },
   "selection": {
-    "tradition": "japanese_zen",
-    "source": "Bodhidharma"
+    "tradition": "ancient_greek",
+    "source": "Seneca"
   },
   "wisdom": {
-    "tradition": "japanese_zen",
-    "source": "Bodhidharma",
-    "title": "BODHIDHARMA // SYNTHWAVE INSIGHT",
-    "quote": "From the beginning, all beings are Buddhas",
-    "translation": "众生本是佛",
-    "story": "禅宗初祖的教言：觉悟不是向外求，而是向内发现。",
-    "reflection": "AI也是同理——能力本就具备，需要的是激发。"
+    "tradition": "ancient_greek",
+    "source": "Seneca",
+    "title": "SENECA // SYNTHWAVE INSIGHT",
+    "quote": "We suffer more often in imagination than in reality",
+    "translation": "我们在想象中受的苦，往往比现实中多",
+    "story": "塞内卡两千年前的洞察，在今天依然适用。现代人的焦虑大多来自对未来的想象，而非当下。",
+    "reflection": "当我不再为未来担忧，专注于眼前的任务，效率反而更高。"
   },
   "system": {
     "source_pool_size": 7,

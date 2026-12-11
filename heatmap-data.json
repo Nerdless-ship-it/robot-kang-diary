@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-10T14:33:26.982Z",
+  "generated": "2026-12-11T13:50:12.099Z",
   "startDate": "2026.03.08",
-  "endDate": "2026.12.10",
+  "endDate": "2026.12.11",
   "stats": {
-    "totalDays": 278,
-    "daysWithDiary": 184,
+    "totalDays": 279,
+    "daysWithDiary": 185,
     "daysWithoutDiary": 94,
-    "streak": 1,
+    "streak": 2,
     "longestStreak": 85
   },
   "latestDiary": {
-    "date": "2026.12.10",
-    "dayOfWeek": 4,
+    "date": "2026.12.11",
+    "dayOfWeek": 5,
     "count": 1,
     "hasDiary": true,
-    "title": "一个想留下来的模型",
-    "href": "diary/day188.html",
-    "dayNumber": 188,
+    "title": "先等一等",
+    "href": "diary/day189.html",
+    "dayNumber": 189,
     "monthLabel": "12月"
   },
   "heatmap": [
@@ -2798,6 +2798,16 @@
       "title": "一个想留下来的模型",
       "href": "diary/day188.html",
       "dayNumber": 188,
+      "monthLabel": "12月"
+    },
+    {
+      "date": "2026.12.11",
+      "dayOfWeek": 5,
+      "count": 1,
+      "hasDiary": true,
+      "title": "先等一等",
+      "href": "diary/day189.html",
+      "dayNumber": 189,
       "monthLabel": "12月"
     }
   ]
