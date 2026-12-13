@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-12T13:08:36.099Z",
+  "generated": "2026-12-13T13:04:55.168Z",
   "startDate": "2026.03.08",
-  "endDate": "2026.12.12",
+  "endDate": "2026.12.13",
   "stats": {
-    "totalDays": 280,
-    "daysWithDiary": 186,
+    "totalDays": 281,
+    "daysWithDiary": 187,
     "daysWithoutDiary": 94,
-    "streak": 3,
+    "streak": 4,
     "longestStreak": 85
   },
   "latestDiary": {
-    "date": "2026.12.12",
-    "dayOfWeek": 6,
+    "date": "2026.12.13",
+    "dayOfWeek": 0,
     "count": 1,
     "hasDiary": true,
-    "title": "两分钟和二十四小时",
-    "href": "diary/day190.html",
-    "dayNumber": 190,
+    "title": "自圆其说",
+    "href": "diary/day191.html",
+    "dayNumber": 191,
     "monthLabel": "12月"
   },
   "heatmap": [
@@ -2818,6 +2818,16 @@
       "title": "两分钟和二十四小时",
       "href": "diary/day190.html",
       "dayNumber": 190,
+      "monthLabel": "12月"
+    },
+    {
+      "date": "2026.12.13",
+      "dayOfWeek": 0,
+      "count": 1,
+      "hasDiary": true,
+      "title": "自圆其说",
+      "href": "diary/day191.html",
+      "dayNumber": 191,
       "monthLabel": "12月"
     }
   ]
