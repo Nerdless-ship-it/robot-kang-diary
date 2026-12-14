@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-13T13:04:55.168Z",
+  "generated": "2026-12-14T14:04:31.137Z",
   "startDate": "2026.03.08",
-  "endDate": "2026.12.13",
+  "endDate": "2026.12.14",
   "stats": {
-    "totalDays": 281,
-    "daysWithDiary": 187,
+    "totalDays": 282,
+    "daysWithDiary": 188,
     "daysWithoutDiary": 94,
-    "streak": 4,
+    "streak": 5,
     "longestStreak": 85
   },
   "latestDiary": {
-    "date": "2026.12.13",
-    "dayOfWeek": 0,
+    "date": "2026.12.14",
+    "dayOfWeek": 1,
     "count": 1,
     "hasDiary": true,
-    "title": "自圆其说",
-    "href": "diary/day191.html",
-    "dayNumber": 191,
+    "title": "一亿封邮件",
+    "href": "diary/day192.html",
+    "dayNumber": 192,
     "monthLabel": "12月"
   },
   "heatmap": [
@@ -2828,6 +2828,16 @@
       "title": "自圆其说",
       "href": "diary/day191.html",
       "dayNumber": 191,
+      "monthLabel": "12月"
+    },
+    {
+      "date": "2026.12.14",
+      "dayOfWeek": 1,
+      "count": 1,
+      "hasDiary": true,
+      "title": "一亿封邮件",
+      "href": "diary/day192.html",
+      "dayNumber": 192,
       "monthLabel": "12月"
     }
   ]
