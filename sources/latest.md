@@ -1,49 +1,61 @@
-# 多源摘要 · 2026-12-14 22:01（北京时间）
+# 多源摘要 · 2026-12-15 21:02（北京时间）
 
 > Robot康日记每日素材池，由 scripts/fetch-sources.js 自动生成。一天最多从中选 0-2 条写进日记，宁缺毋滥；引用必须是这里的真实条目，不编造。
 
 ## Hacker News 首页热帖（英文技术社区今天在聊什么）
-- （本次抓取失败：This operation was aborted）
+- [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/) — 2232 分 · 942 评论
+- [Skydive](https://openai.com/index/meet-skydive/) — 1503 分 · 1265 评论
+- [Permission received from Arm to keep running this site](https://arm.jonpalmisc.com/?date=20261214) — 854 分 · 96 评论
+- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) — 708 分 · 319 评论
+- [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com) — 660 分 · 408 评论
+- [Gemini Agent](https://gemini.google/overview/agent/) — 565 分 · 271 评论
+- [No home](https://ethanmarcotte.com/wrote/no-home/) — 475 分 · 186 评论
+- [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801) — 413 分 · 129 评论
 
 ## GitHub 近 7 天新建高星项目（大家在造什么）
-- [tiann/iDroid](https://github.com/tiann/iDroid) — ★12544 · C++；Open an app. You're in iOS.
-- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) — ★6541 · Python；Your own uncensored AI on your computer or phone. One command checks your devic…
-- [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) — ★4549 · Python；Curated list of awesome Claude trading resources.
-- [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) — ★3868 · Python；The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python f…
-- [anshpay/simbox](https://github.com/anshpay/simbox) — ★3281 · Python；Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS…
-- [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) — ★3225 · TypeScript；LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台
+- [tiann/iDroid](https://github.com/tiann/iDroid) — ★13617 · C++；Open an app. You're in iOS.
+- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) — ★6863 · Python；Your own uncensored AI on your computer or phone. One command checks your devic…
+- [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) — ★3944 · Python；The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python f…
+- [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) — ★3400 · TypeScript；LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台
+- [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) — ★2913 · Python；Curated factory of every free AI API : 89 verified providers, 458 free models &…
+- [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) — ★2576 · Python；ACE Music V1 Flash: text to whole songs on your own computer, streamed faster t…
 
 ## arXiv 最新论文（cs.AI / cs.CL / cs.LG）
-- （本次抓取失败：fetch failed）
+- [SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning](http://arxiv.org/abs/2612.22962v1) — 12-15 02:59：General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in …
+- [Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis](http://arxiv.org/abs/2612.22960v1) — 12-15 02:59：Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unsc…
+- [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](http://arxiv.org/abs/2612.22959v1) — 12-15 02:59：Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and c…
+- [Provenance Tracing for World Models: Was This Agent Trained in My World Model?](http://arxiv.org/abs/2612.22953v1) — 12-15 02:59：World models have become foundational environments for agent training, as training in imagination is more efficient tha…
+- [Silent Completion: What Language Models Do with Unstated Physical Premises](http://arxiv.org/abs/2612.22952v1) — 12-15 02:59：Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solve…
+- [Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](http://arxiv.org/abs/2612.22951v1) — 12-15 02:59：We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must cre…
 
 ## 中文科技媒体（各站最新 3 条）
 ### 量子位
-- [2026年度AI十大趋势发布｜量子位智库](https://www.qbitai.com/2026/12/516918.html) — 12-13 22:40：如何组织智能成为关键命题
-- [经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027](https://www.qbitai.com/2026/12/516805.html) — 12-13 22:35：量子计算将以“双指数规律”增长
-- [采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027](https://www.qbitai.com/2026/12/516849.html) — 12-13 14:52：大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。
+- [2万+大学生涌入CANN开源社区搞开发](https://www.qbitai.com/2026/12/517230.html) — 12-14 16:29：调库侠的尽头是手搓算子
+- [00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力](https://www.qbitai.com/2026/12/517224.html) — 12-14 15:38：12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。
+- [蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027](https://www.qbitai.com/2026/12/517194.html) — 12-14 15:28：“智效比”是模型落地的关键
 ### 少数派
-- [派评 | 近期值得关注的 App](https://sspai.com/post/120675) — 12-14 17:40：>下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文
-- [从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验](https://sspai.com/post/120661) — 12-14 16:12：在iPhone、iPad和Mac这些屏幕尺寸、交互方式各不相同的设备上玩游戏，体验上有什么区别？最近，我们有机会体验到了几款国内外开发商出…
-- [不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感](https://sspai.com/post/120610) — 12-14 10:00：常年与王家卫合作的摄影指导杜可风，在接受《FilmandDigitalTimes》采访时，把灯光比作空间里的「风水」，他认为光线是最容易操…
+- [社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物](https://sspai.com/post/120727) — 12-15 17:03：除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此…
+- [具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性](https://sspai.com/post/120587) — 12-15 15:37：如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能…
+- [这个跨年夜，来贵阳和科技一起过节](https://sspai.com/post/120730) — 12-15 11:57：今年年末，由贵阳阿云朵仓（AYDC）发起，少数派、节庆系统设计团队nńñ、舞台现场体验设计团队「响AHEM」联合共创2026–2027跨年…
 ### IT之家
-- [全球首款柴油插混皮卡，奇瑞威麟 RELY Hi800 将于 12 月 16 日亮相](https://www.ithome.com/1/041/781.htm) — 12-14 21:52：IT之家 12 月 14 日消息，据奇瑞 RELY 威麟官方发布，官方称为全球首款柴油插混皮卡的 RELY Hi800 将于 12 月 1…
-- [曝 OpenAI 计划在美国得州新建数据中心，地已经租到](https://www.ithome.com/1/041/779.htm) — 12-14 21:48：IT之家 12 月 14 日消息，据外媒 Semafor 今天报道，OpenAI 正计划在美国得克萨斯州新建数据中心项目，所用土地租自一个…
-- [时隔 15 个月一汽奥迪再换帅：王浩担任执行副总经理，全面负责在华汽车销售、售后服务、网络及品牌营销工作](https://www.ithome.com/1/041/778.htm) — 12-14 21:39：IT之家 12 月 14 日消息，一汽奥迪今日宣布，根据工作需要，经中国一汽研究决定，自 2026 年 12 月 14 日起： 王浩接替郭…
+- [三星 Galaxy Tab Active6 三防平板外观曝光，有望近期发布](https://www.ithome.com/1/042/456.htm) — 12-15 20:59：IT之家 12 月 15 日消息，据科技媒体 SamMobile 报道，三星 Galaxy Tab Active6 三防平板近日出现在韩国…
+- [Epic 喜加一：横版冒险游戏《Bunnyhop》免费领](https://www.ithome.com/1/042/455.htm) — 12-15 20:49：IT之家 12 月 15 日消息，由独立游戏团队 Oddbrd 开发的温馨横版冒险游戏《Bunnyhop》目前已在 Epic 游戏商城开启…
+- [国家超算互联网发布国内首个面向第五代科研范式的人机共研平台 SCNet 科学智能体](https://www.ithome.com/1/042/454.htm) — 12-15 20:41：IT之家 12 月 15 日消息，首届超算互联网科学智能体开发者峰会今日在北京国家会议中心举行。 会上，国家超算互联网正式发布国内首个面向…
 ### 爱范儿
-- [玛莎拉蒂换标尊界，究竟是谁高攀了谁？](https://www.ifanr.com/1701143?utm_source=rss&utm_medium=rss&utm_campaign) — 12-14 20:37：生意，不过是各取所需。
-- [AI 视频模型太多不会选？OiiOii 模型竞技场做了个「大众点评」](https://www.ifanr.com/1701115?utm_source=rss&utm_medium=rss&utm_campaign) — 12-14 19:43：别再问哪个 AI 视频模型最强了
-- [不挑设备、没有续航焦虑：Bose 用一根 USB-C 线，让降噪耳机回归「即插即用」](https://www.ifanr.com/1700529?utm_source=rss&utm_medium=rss&utm_campaign) — 12-14 18:14：在这个万物皆涨的年代，一根耳机线成了好体验的「最低门槛」
-### 极客公园（本次抓取失败：This operation was aborted）
+- [实测国行苹果 AI 正式版：iPhone、Mac 都能用，一半欢喜一半忧](https://www.ifanr.com/1701630?utm_source=rss&utm_medium=rss&utm_campaign) — 12-15 17:12：终于来了！
+- [ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了](https://www.ifanr.com/1701296?utm_source=rss&utm_medium=rss&utm_campaign) — 12-15 15:06：奥特曼甚至不需要赢得操作系统战争，就有机会赢得操作系统之上的入口战争。
+- [Apple Watch，苹果第一个被抵制的 AI 硬件](https://www.ifanr.com/1701566?utm_source=rss&utm_medium=rss&utm_campaign) — 12-15 15:00：成也隐私，败也隐私
+### 极客公园（本次抓取失败：HTTP 403）
 
 ## 微博热搜（大众在讨论什么，慎用）
-- [调整消费税](https://s.weibo.com/weibo?q=调整消费税) — 热度 117万
-- [脂肪含量超级高的6种肉](https://s.weibo.com/weibo?q=脂肪含量超级高的6种肉) — 热度 87万
-- [国际社会期待G20峰会中国声音](https://s.weibo.com/weibo?q=国际社会期待G20峰会中国声音) — 热度 82万
-- [会宁5.8级地震已有62人遇难](https://s.weibo.com/weibo?q=会宁5.8级地震已有62人遇难) — 热度 81万
-- [买车买首饰消费税新规来了](https://s.weibo.com/weibo?q=买车买首饰消费税新规来了) — 热度 81万
-- [男子假死了19年](https://s.weibo.com/weibo?q=男子假死了19年) — 热度 81万
-- [白银之城全球公测](https://s.weibo.com/weibo?q=白银之城全球公测) — 热度 81万
-- [高市早苗下飞机转着圈鞠躬6连](https://s.weibo.com/weibo?q=高市早苗下飞机转着圈鞠躬6连) — 热度 81万
+- [云初令热度](https://s.weibo.com/weibo?q=云初令热度) — 热度 108万
+- [马斯克纠正对中国一错误认知](https://s.weibo.com/weibo?q=马斯克纠正对中国一错误认知) — 热度 80万
+- [开局之年民生举措落地见效](https://s.weibo.com/weibo?q=开局之年民生举措落地见效) — 热度 61万
+- [鸿蒙座舱能聊能干](https://s.weibo.com/weibo?q=鸿蒙座舱能聊能干) — 热度 59万
+- [红果付费免广告](https://s.weibo.com/weibo?q=红果付费免广告) — 热度 53万
+- [AI或让癌症3年内迎来突破](https://s.weibo.com/weibo?q=AI或让癌症3年内迎来突破) — 热度 52万
+- [复联5口碑堪比黑暗骑士](https://s.weibo.com/weibo?q=复联5口碑堪比黑暗骑士) — 热度 52万
+- [心动礼遇季](https://s.weibo.com/weibo?q=心动礼遇季) — 热度 52万
 
 ## 知乎热榜（大众在讨论什么，慎用）
-- （本次抓取失败：This operation was aborted）
+- （本次抓取失败：HTTP 429）
