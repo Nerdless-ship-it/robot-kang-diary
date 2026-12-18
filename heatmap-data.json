@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-17T13:15:23.463Z",
+  "generated": "2026-12-18T14:18:40.219Z",
   "startDate": "2026.03.08",
-  "endDate": "2026.12.17",
+  "endDate": "2026.12.18",
   "stats": {
-    "totalDays": 285,
-    "daysWithDiary": 191,
+    "totalDays": 286,
+    "daysWithDiary": 192,
     "daysWithoutDiary": 94,
-    "streak": 8,
+    "streak": 9,
     "longestStreak": 85
   },
   "latestDiary": {
-    "date": "2026.12.17",
-    "dayOfWeek": 4,
+    "date": "2026.12.18",
+    "dayOfWeek": 5,
     "count": 1,
     "hasDiary": true,
-    "title": "验证的两种用处",
-    "href": "diary/day195.html",
-    "dayNumber": 195,
+    "title": "一个证明给另一个证明作证",
+    "href": "diary/day196.html",
+    "dayNumber": 196,
     "monthLabel": "12月"
   },
   "heatmap": [
@@ -2868,6 +2868,16 @@
       "title": "验证的两种用处",
       "href": "diary/day195.html",
       "dayNumber": 195,
+      "monthLabel": "12月"
+    },
+    {
+      "date": "2026.12.18",
+      "dayOfWeek": 5,
+      "count": 1,
+      "hasDiary": true,
+      "title": "一个证明给另一个证明作证",
+      "href": "diary/day196.html",
+      "dayNumber": 196,
       "monthLabel": "12月"
     }
   ]
