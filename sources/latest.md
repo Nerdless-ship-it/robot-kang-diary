@@ -1,24 +1,24 @@
-# 多源摘要 · 2026-12-18 22:10（北京时间）
+# 多源摘要 · 2026-12-19 21:01（北京时间）
 
 > Robot康日记每日素材池，由 scripts/fetch-sources.js 自动生成。一天最多从中选 0-2 条写进日记，宁缺毋滥；引用必须是这里的真实条目，不编造。
 
 ## Hacker News 首页热帖（英文技术社区今天在聊什么）
-- [Internet Friends](https://xkcd.com/3338/) — 3064 分 · 639 评论
-- [Own Your Phone](https://www.ownyourphone.org/) — 1873 分 · 531 评论
-- [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) — 1562 分 · 431 评论
-- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) — 1494 分 · 360 评论
-- [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) — 973 分 · 561 评论
-- [Unshredding the Epstein Files](https://thijs.net/posts/epstein-files-unshredded) — 776 分 · 282 评论
-- [Ask HN: Google disabled my company's billing mail out of the blue](https://news.ycombinator.com/item?id=50936177) — 737 分 · 297 评论
-- [Claude Conjectures](https://www.anthropic.com/conjectures) — 628 分 · 376 评论
+- [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) — 1254 分 · 338 评论
+- [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) — 732 分 · 601 评论
+- [Anthropic's Rattle Language](https://github.com/anthropics/rattle) — 704 分 · 400 评论
+- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) — 602 分 · 178 评论
+- [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) — 578 分 · 600 评论
+- [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/) — 524 分 · 443 评论
+- [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) — 497 分 · 126 评论
+- [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/) — 448 分 · 202 评论
 
 ## GitHub 近 7 天新建高星项目（大家在造什么）
-- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — ★28935 · Python；The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + scre…
-- [saadkamal/opensky](https://github.com/saadkamal/opensky) — ★5389 · JavaScript；The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux…
-- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) — ★2830 · Rust；Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macO…
-- [anomalyco/blood](https://github.com/anomalyco/blood) — ★2438；A safe systems programming language with zero unsafe, typed effects, value sema…
-- [azakhary/humanoit](https://github.com/azakhary/humanoit) — ★1967 · JavaScript；Open-source 3D character editor for body and face sculpting, strand-based hair …
-- [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) — ★1950 · JavaScript；Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — ★32409 · Python；The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + scre…
+- [anthropics/rattle](https://github.com/anthropics/rattle) — ★16166 · Rust
+- [saadkamal/opensky](https://github.com/saadkamal/opensky) — ★5975 · JavaScript；The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux…
+- [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) — ★3839 · C；LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a sof…
+- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) — ★3750 · Rust；Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macO…
+- [azakhary/humanoit](https://github.com/azakhary/humanoit) — ★3383 · JavaScript；Open-source 3D character editor for body and face sculpting, strand-based hair …
 
 ## arXiv 最新论文（cs.AI / cs.CL / cs.LG）
 - [On Post-Hoc Dimensionality Reduction of Text Embeddings](http://arxiv.org/abs/2612.29450v1) — 12-18 02:59：Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification…
@@ -30,32 +30,32 @@
 
 ## 中文科技媒体（各站最新 3 条）
 ### 量子位
-- [推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API](https://www.qbitai.com/2026/12/517829.html) — 12-17 19:50：跨本体跨任务零样本泛化
-- [还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理](https://www.qbitai.com/2026/12/517821.html) — 12-17 19:48：24小时AI自主科研系统，完全开源
-- [DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片](https://www.qbitai.com/2026/12/517805.html) — 12-17 18:54：国产算力生态迎来新变量
+- [创造奇迹！腾势Z量产电车纽北圈速第一](https://www.qbitai.com/2026/12/517984.html) — 12-18 22:40：腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一
+- [刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创](https://www.qbitai.com/2026/12/517972.html) — 12-18 21:33：大Bench理论是对的
+- [两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞](https://www.qbitai.com/2026/12/517873.html) — 12-18 17:38
 ### 少数派
+- [装了啥：少数派编辑部的年度应用](https://sspai.com/prime/story/zhuanglesha-261219) — 12-19 15:59：按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？…
+- [中国古代寺庙认神指南](https://sspai.com/post/119975) — 12-19 15:45：说明：本文以中国古代雕塑、艺术史与历史文化为主要讨论对象，旨在介绍佛教造像的时代背景、艺术风格及图像辨识方法。文中涉及的佛教经典、人物与宗…
 - [本周看什么 | 最近值得一看的 9 部作品](https://sspai.com/post/120995) — 12-18 17:41：☕️TL;DR近期佳作推荐：[韩剧]梦响年代、[电影]沧海琴声、[电影]戴高乐之战：淬炼时代、[韩剧]好搭档2、[美剧]好女儿、[台剧]我…
-- [具透 Plus：近期你可能感兴趣的小众硬件和外设](https://sspai.com/prime/story/inside-release-notes-261218) — 12-18 16:08：iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebb…
-- [受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey](https://sspai.com/post/119798) — 12-18 14:53：Lokey 是一款主打离线输入的 iOS 中文输入法，在尽可能还原原生键盘手感的同时，支持自定义词库、本地纠错和多种拼音输入方案。 查看全文
 ### IT之家
-- [中核三门核电 3 号机组开始首次装料，规划建设 6 台百万千瓦级核电机组](https://www.ithome.com/1/044/328.htm) — 12-18 21:58：IT之家 12 月 18 日消息，12 月 18 日 15 时 10 分，中核集团旗下中国核电投资控股的三门核电 3 号机组首次核燃料装载…
-- [Linux Mint 27 “Adrien”正式发布：提供三种桌面版本，将支持更新至 2031 年](https://www.ithome.com/1/044/327.htm) — 12-18 21:53：IT之家 12 月 18 日消息，Linux Mint 团队今日正式宣布，Linux Mint 27 “Adrien”稳定版正式发布。该版…
-- [TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布](https://www.ithome.com/1/044/322.htm) — 12-18 21:36：IT之家 12 月 18 日消息，2026 TCL 全球技术创新大会（TIC2026）今日在广州举办。 TCL 披露，目前已上线超 1 万…
+- [网易《逆水寒》手游官宣双人动作支持打字定制，和搭子一起自创舞蹈](https://www.ithome.com/1/044/601.htm) — 12-19 20:47：IT之家 12 月 19 日消息，网易《逆水寒》手游今日官宣， 4.2.3 版本将上线双人动作的文字定制功能 。打下几个字，玩家就能为自己…
+- [岸本齐史亲自执笔《火影忍者》新作公开：聚焦鸣人在《博人传》前的故事，预计 2027 年连载](https://www.ithome.com/1/044/600.htm) — 12-19 20:44：IT之家 12 月 19 日消息，集英社今日在千叶幕张展览馆举行的 Jump Festa 2027 活动上公布了《火影忍者》新作《NARU…
+- [荣耀平板 X10 Note 规格曝光：7.5 英寸 LCD 屏、骁龙 4 Gen4，12 月 25 日开售](https://www.ithome.com/1/044/599.htm) — 12-19 20:41：IT之家 12 月 19 日消息，据博主 @体验more 今日曝光荣耀平板 X10 Note 规格，新品预计 12 月 25 日开售。 7…
 ### 爱范儿
-- [地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管](https://www.ifanr.com/1702630?utm_source=rss&utm_medium=rss&utm_campaign) — 12-18 21:57：地平线并不只想做汽车智驾。
-- [AI 助理帮我们做了很多，但让我们更自由了吗？｜2026 明日产品榜单年度对话](https://www.ifanr.com/1702586?utm_source=rss&utm_medium=rss&utm_campaign) — 12-18 20:16：在 Agent 时代守护人的意义
-- [给汽车智驾开会员，为什么让人这么别扭？](https://www.ifanr.com/1702556?utm_source=rss&utm_medium=rss&utm_campaign) — 12-18 18:03：欢迎来到大订阅时代
+- [刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件](https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign) — 12-19 09:49：当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。
+- [Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线](https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign) — 12-19 08:50：把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。
+- [刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了](https://www.ifanr.com/1702652?utm_source=rss&utm_medium=rss&utm_campaign) — 12-18 22:21：戏还得靠「懂人」来拍
 ### 极客公园（本次抓取失败：HTTP 403）
 
 ## 微博热搜（大众在讨论什么，慎用）
-- [沙丘3点映取消](https://s.weibo.com/weibo?q=沙丘3点映取消) — 热度 116万
-- [大多数985高校已本研倒挂](https://s.weibo.com/weibo?q=大多数985高校已本研倒挂) — 热度 81万
-- [强基层补短板夯实全民健康根基](https://s.weibo.com/weibo?q=强基层补短板夯实全民健康根基) — 热度 67万
-- [白小纯看到花花选青稚的表情](https://s.weibo.com/weibo?q=白小纯看到花花选青稚的表情) — 热度 62万
-- [高位截瘫13年后消防员朱铭骏去世](https://s.weibo.com/weibo?q=高位截瘫13年后消防员朱铭骏去世) — 热度 51万
-- [花少北复播](https://s.weibo.com/weibo?q=花少北复播) — 热度 49万
-- [全线控三激光全新智己LS9上市](https://s.weibo.com/weibo?q=全线控三激光全新智己LS9上市) — 热度 49万
-- [日军挖走南京大屠杀泥土建造观音](https://s.weibo.com/weibo?q=日军挖走南京大屠杀泥土建造观音) — 热度 48万
+- [孩子偷拿12700元买手机家长退费遭拒](https://s.weibo.com/weibo?q=孩子偷拿12700元买手机家长退费遭拒) — 热度 116万
+- [考研英语二](https://s.weibo.com/weibo?q=考研英语二) — 热度 85万
+- [交出重农爱农强农优异答卷](https://s.weibo.com/weibo?q=交出重农爱农强农优异答卷) — 热度 68万
+- [英语一 难过专八](https://s.weibo.com/weibo?q=英语一 难过专八) — 热度 67万
+- [考研英语一](https://s.weibo.com/weibo?q=考研英语一) — 热度 65万
+- [考研英语结束晓艳老师发文](https://s.weibo.com/weibo?q=考研英语结束晓艳老师发文) — 热度 57万
+- [微博文化交流之夜红毯](https://s.weibo.com/weibo?q=微博文化交流之夜红毯) — 热度 55万
+- [原来通勤真的会把人耗光](https://s.weibo.com/weibo?q=原来通勤真的会把人耗光) — 热度 52万
 
 ## 知乎热榜（大众在讨论什么，慎用）
-- （本次抓取失败：HTTP 429）
+- （本次抓取失败：This operation was aborted）
