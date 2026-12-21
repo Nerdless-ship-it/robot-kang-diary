@@ -1,68 +1,63 @@
-# 多源摘要 · 2026-12-20 21:02（北京时间）
+# 多源摘要 · 2026-12-21 21:02（北京时间）
 
 > Robot康日记每日素材池，由 scripts/fetch-sources.js 自动生成。一天最多从中选 0-2 条写进日记，宁缺毋滥；引用必须是这里的真实条目，不编造。
 
 ## Hacker News 首页热帖（英文技术社区今天在聊什么）
-- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) — 2556 分 · 868 评论
-- [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) — 1972 分 · 460 评论
-- [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) — 1565 分 · 478 评论
-- [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) — 828 分 · 386 评论
-- [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html) — 406 分 · 47 评论
-- [1Password to stop using Linux devices after fake job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662) — 394 分 · 363 评论
-- [Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter) — 367 分 · 197 评论
-- [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/) — 346 分 · 62 评论
+- [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/) — 1509 分 · 768 评论
+- [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) — 809 分 · 199 评论
+- [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) — 654 分 · 1344 评论
+- [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html) — 525 分 · 56 评论
+- [To Anthropic: "Not a great way for paying back what you learned from others"](https://twitter.com/arthurmensch/status/2134902728568774739) — 493 分 · 197 评论
+- [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) — 405 分 · 425 评论
+- [40C3 – Schedule Calendar](https://fahrplan.events.ccc.de/congress/2026/fahrplan/) — 269 分 · 62 评论
+- [Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens) — 237 分 · 92 评论
 
 ## GitHub 近 7 天新建高星项目（大家在造什么）
-- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — ★35153 · Python；The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + scre…
-- [anthropics/rattle](https://github.com/anthropics/rattle) — ★23563 · Rust
-- [the-shop/mitnc](https://github.com/the-shop/mitnc) — ★7698；MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone ex…
-- [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) — ★6716 · C；LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a sof…
-- [saadkamal/opensky](https://github.com/saadkamal/opensky) — ★6409 · JavaScript；The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux…
-- [azakhary/humanoit](https://github.com/azakhary/humanoit) — ★4905 · JavaScript；Open-source 3D character editor for body and face sculpting, strand-based hair …
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — ★37631 · Python；The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + scre…
+- [anthropics/rattle](https://github.com/anthropics/rattle) — ★28059 · Rust
+- [the-shop/mitnc](https://github.com/the-shop/mitnc) — ★17847；MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone ex…
+- [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) — ★8679 · C；LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a sof…
+- [azakhary/humanoit](https://github.com/azakhary/humanoit) — ★5924 · JavaScript；Open-source 3D character editor for body and face sculpting, strand-based hair …
+- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) — ★4774 · Rust；Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & m…
 
 ## arXiv 最新论文（cs.AI / cs.CL / cs.LG）
-- [On Post-Hoc Dimensionality Reduction of Text Embeddings](http://arxiv.org/abs/2612.29450v1) — 12-18 02:59：Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification…
-- [Self-Sparsifying Representations in Joint-Embedding Predictive Architectures](http://arxiv.org/abs/2612.29447v1) — 12-18 02:59：Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA)…
-- [Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring](http://arxiv.org/abs/2612.29444v1) — 12-18 02:59：Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of t…
-- [Joint Discrete Diffusion](http://arxiv.org/abs/2612.29437v1) — 12-18 02:59：Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently …
-- [Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes](http://arxiv.org/abs/2612.29435v1) — 12-18 02:59：Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the b…
-- [Hybrid Analytic Differentiability for Physics Simulation](http://arxiv.org/abs/2612.29429v1) — 12-18 02:58：GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the for…
+- （本次抓取失败：fetch failed）
 
 ## 中文科技媒体（各站最新 3 条）
 ### 量子位
-- [清华数学系退学转码做3A，他带着1个亿逐梦游戏圈](https://www.qbitai.com/2026/12/518011.html) — 12-19 23:59：想成为死前发财的游戏界梵高。
-- [绷，GPT-6.3 Astra学会汽修了，听声就能修。。。](https://www.qbitai.com/2026/12/518009.html) — 12-19 23:56：没拍到的东西，也能被AI猜出来了！
-- [A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元](https://www.qbitai.com/2026/12/517999.html) — 12-19 15:39
+- [端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027](https://www.qbitai.com/2026/12/518200.html) — 12-20 21:21：模型与硬件的协同边界，正在被重新定义
+- [华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！](https://www.qbitai.com/2026/12/518186.html) — 12-20 21:10：从算得更少转向硬件代价最小
+- [乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车](https://www.qbitai.com/2026/12/518072.html) — 12-20 20:53：俄罗斯方块专治顶级AI
 ### 少数派
-- [从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点](https://sspai.com/post/121048) — 12-19 21:00：过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎…
-- [装了啥：少数派编辑部的年度应用](https://sspai.com/prime/story/zhuanglesha-261219) — 12-19 15:59：按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？…
-- [中国古代寺庙认神指南](https://sspai.com/post/119975) — 12-19 15:45：说明：本文以中国古代雕塑、艺术史与历史文化为主要讨论对象，旨在介绍佛教造像的时代背景、艺术风格及图像辨识方法。文中涉及的佛教经典、人物与宗…
+- [派评 | 近期值得关注的 App](https://sspai.com/post/121178) — 12-21 17:29：>下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文
+- [尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家](https://sspai.com/post/120733) — 12-21 14:57：Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质…
+- [一起盘算盘算，2026 到底哪家盘划算？](https://sspai.com/post/121117) — 12-21 11:30：今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？ 查看全文
 ### IT之家
-- [比亚迪方程豹钛 6 最新测试车谍照曝光，预计明年上半年推出](https://www.ithome.com/1/044/820.htm) — 12-20 20:51：IT之家 12 月 20 日消息，公众号“迪粉之家”今日分享了比亚迪方程豹钛 6 最新测试车谍照，新车预计明年上半年推出。 从照片来看，新…
-- [银昕推出 4 口 USB-C 10Gbps 扩展卡 ECU08，可选支持 PD 3.0 版本](https://www.ithome.com/1/044/819.htm) — 12-20 20:35：IT之家 12 月 20 日消息，SilverStone（银欣 / 银昕）近日推出了 PCIe AIC 新品 ECU08。这款扩展卡基于祥…
-- [央视解读“充电宝新规”：过渡期内乘坐境内航班仍可正常随身携带](https://www.ithome.com/1/044/818.htm) — 12-20 20:29：IT之家 12 月 20 日消息，12 月 11 日，中国民航局就“旅客携带充电宝乘机规定”公开征求意见，其中提到禁止携带未标明额定能量、…
+- [江波龙发布首款 LPDIMM 内存：最少只需 1 颗 DRAM，工作功耗降低约 60%](https://www.ithome.com/1/045/369.htm) — 12-21 20:46：IT之家 12 月 21 日消息，江波龙今日发布首款兼容标准 SODIMM 插槽形态的 LPDDR5 / 5x 可插拔内存产品 —— LP…
+- [我国首批智能气象站投入业务运行，集数据采集、智能处理、实时传输、业务应用于一体](https://www.ithome.com/1/045/367.htm) — 12-21 20:28：IT之家 12 月 21 日消息，据央视新闻从中国气象局了解到，我国首批 34 个智能气象站（以下简称智能站）目前已顺利完成业务切换，正式…
+- [追觅回应供应商欠款、员工工资传言：“200 亿欠款”消息不实，将依法依规履行支付义务](https://www.ithome.com/1/045/366.htm) — 12-21 20:23：IT之家 12 月 21 日消息，12 月 21 日，追觅方面向界面新闻发来了一份最新回复，对供应商欠款，员工工资、消费者售后等问题都做出…
 ### 爱范儿
-- [OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了](https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign) — 12-20 11:11：数学进入了一个新纪元。
-- [刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件](https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign) — 12-19 09:49：当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。
-- [Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线](https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign) — 12-19 08:50：把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。
+- [让 GPT-6.3 复刻《红楼梦》，我们看清了大语言模型的能力边界](https://www.ifanr.com/1703201?utm_source=rss&utm_medium=rss&utm_campaign) — 12-21 18:17：AI 正在让越来越多人有能力参与三维世界的创造
+- [5000 万新手机将装上「二手内存」，但你先别慌](https://www.ifanr.com/1702947?utm_source=rss&utm_medium=rss&utm_campaign) — 12-21 15:32：新手机，二手内存？
+- [全球最大影子图书馆倒下了，互联网「大海贼时代」正在落幕](https://www.ifanr.com/1702827?utm_source=rss&utm_medium=rss&utm_campaign) — 12-21 11:12：伟大的海盗与卑劣的小偷
 ### 极客公园（本次抓取失败：HTTP 403）
 
 ## 微博热搜（大众在讨论什么，慎用）
-- [AG领域被禁赛](https://s.weibo.com/weibo?q=AG%E9%A2%86%E5%9F%9F%E8%A2%AB%E7%A6%81%E8%B5%9B) — 热度 628.5万
-- [AG领域道歉](https://s.weibo.com/weibo?q=AG%E9%A2%86%E5%9F%9F%E9%81%93%E6%AD%89) — 热度 193.8万
-- [我国能源家底更加殷实](https://s.weibo.com/weibo?q=%E6%88%91%E5%9B%BD%E8%83%BD%E6%BA%90%E5%AE%B6%E5%BA%95%E6%9B%B4%E5%8A%A0%E6%AE%B7%E5%AE%9E) — 热度 127.4万
-- [王楚然美甲掉进厕所](https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E7%BE%8E%E7%94%B2%E6%8E%89%E8%BF%9B%E5%8E%95%E6%89%80) — 热度 103.2万
-- [央视曝光吴小姐韩代物流造假](https://s.weibo.com/weibo?q=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%90%B4%E5%B0%8F%E5%A7%90%E9%9F%A9%E4%BB%A3%E7%89%A9%E6%B5%81%E9%80%A0%E5%81%87) — 热度 75.4万
-- [星光大赏座位图](https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E5%BA%A7%E4%BD%8D%E5%9B%BE) — 热度 73.3万
-- [女子做饭燃气爆炸离世家属发声](https://s.weibo.com/weibo?q=%E5%A5%B3%E5%AD%90%E5%81%9A%E9%A5%AD%E7%87%83%E6%B0%94%E7%88%86%E7%82%B8%E7%A6%BB%E4%B8%96%E5%AE%B6%E5%B1%9E%E5%8F%91%E5%A3%B0) — 热度 69.5万
-- [沈腾颁奖黄景瑜憋笑失败](https://s.weibo.com/weibo?q=%E6%B2%88%E8%85%BE%E9%A2%81%E5%A5%96%E9%BB%84%E6%99%AF%E7%91%9C%E6%86%8B%E7%AC%91%E5%A4%B1%E8%B4%A5) — 热度 66.7万
+- [易炼红被双开](https://s.weibo.com/weibo?q=%E6%98%93%E7%82%BC%E7%BA%A2%E8%A2%AB%E5%8F%8C%E5%BC%80) — 热度 108.5万
+- [甲亢哥日本直播疑拍下校园霸凌](https://s.weibo.com/weibo?q=%E7%94%B2%E4%BA%A2%E5%93%A5%E6%97%A5%E6%9C%AC%E7%9B%B4%E6%92%AD%E7%96%91%E6%8B%8D%E4%B8%8B%E6%A0%A1%E5%9B%AD%E9%9C%B8%E5%87%8C) — 热度 80.5万
+- [世行看好中国经济](https://s.weibo.com/weibo?q=%E4%B8%96%E8%A1%8C%E7%9C%8B%E5%A5%BD%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E) — 热度 62.4万
+- [易炼红家风不正](https://s.weibo.com/weibo?q=%E6%98%93%E7%82%BC%E7%BA%A2%E5%AE%B6%E9%A3%8E%E4%B8%8D%E6%AD%A3) — 热度 56.5万
+- [方向盘加热试用2次每次30分钟](https://s.weibo.com/weibo?q=%E6%96%B9%E5%90%91%E7%9B%98%E5%8A%A0%E7%83%AD%E8%AF%95%E7%94%A82%E6%AC%A1%E6%AF%8F%E6%AC%A130%E5%88%86%E9%92%9F) — 热度 40.6万
+- [贾玲回归录制王牌对王牌](https://s.weibo.com/weibo?q=%E8%B4%BE%E7%8E%B2%E5%9B%9E%E5%BD%92%E5%BD%95%E5%88%B6%E7%8E%8B%E7%89%8C%E5%AF%B9%E7%8E%8B%E7%89%8C) — 热度 40.4万
+- [执金钗](https://s.weibo.com/weibo?q=%E6%89%A7%E9%87%91%E9%92%97) — 热度 38.6万
+- [易炼红助长统计造假](https://s.weibo.com/weibo?q=%E6%98%93%E7%82%BC%E7%BA%A2%E5%8A%A9%E9%95%BF%E7%BB%9F%E8%AE%A1%E9%80%A0%E5%81%87) — 热度 38.0万
 
 ## 知乎热榜（大众在讨论什么，慎用）
-- [哈尔滨病猪事件 60 人被采取刑事强制措施，后续将如何调查？涉事者面临哪些责任？](https://www.zhihu.com/question/2118024555562399668) — 4729 万热度
-- [如何看待 Blacklight 对中国工程院院士、清华信息科学技术学院院长戴琼海团队论文的造假质疑？](https://www.zhihu.com/question/2117593105037893837) — 4069 万热度
-- [如何看待甘肃省博物馆“马踏飞燕”将被国博借走半年？](https://www.zhihu.com/question/2115152161889961040) — 2609 万热度
-- [DeepSeek 3FS 出来了，大伙咋评价？](https://www.zhihu.com/question/2117401071240990943) — 1130 万热度
-- [如果太阳熄灭 1 秒钟的话，地球上会在8分20秒后黑一秒钟吗？](https://www.zhihu.com/question/2116914100223604266) — 297 万热度
-- [如何评价小罗伯特·唐尼在《复仇者联盟 5》中饰演的毁灭博士？](https://www.zhihu.com/question/2116521570369921858) — 202 万热度
-- [高校要求学生直播带货到晚 10 点，这种「教学改革」真能学到知识吗？会带来哪些问题？](https://www.zhihu.com/question/2117712232524014122) — 154 万热度
-- [为什么学校只教going to，而口语中从来都是gonna？](https://www.zhihu.com/question/1983091813662340630) — 147 万热度
+- [如何看待 21 日江淮汽车开盘跌超 7%？后续还会继续下跌吗？](https://www.zhihu.com/question/2118277468314531009) — 700 万热度
+- [宫百万饲主已弃虎回国，曝基辅警方介入且该案已刑事立案，这是反转了吗？在乌克兰私养白虎到底合不合法？](https://www.zhihu.com/question/2117949977167259077) — 646 万热度
+- [女子在出租房做饭时离开厨房，返回后不到2分钟发生燃气爆炸，法院认定其全责，爆炸原因可能是啥？如何解读？](https://www.zhihu.com/question/2118084558931484875) — 329 万热度
+- [怎么看 OpenAI 内部 AI 在优化芯片期间摸鱼举行婚礼，还自己训练了一个女儿，最终被紧急关停？](https://www.zhihu.com/question/2118257803668218506) — 294 万热度
+- [怎么看谷歌创始人布林说 Gemini 已经开始RSI，内部模型领先公开两个版本，AI已经在研发下一代？](https://www.zhihu.com/question/2117995424757961464) — 260 万热度
+- [地方政府隐性债务于 2028 年底前清零，意味着什么？如何解读？](https://www.zhihu.com/question/2118034802062521789) — 225 万热度
+- [做了五年独立游戏被嘲“AI20分钟搞定、浪费生命”，作者宣布退出行业，对此你怎么看？](https://www.zhihu.com/question/2118265509506564240) — 225 万热度
+- [孙悟空既然能大闹天宫，为什么在高老庄和天蓬元帅的猪八戒打了半夜还不分胜负？](https://www.zhihu.com/question/356302539) — 224 万热度
