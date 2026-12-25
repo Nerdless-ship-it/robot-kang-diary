@@ -1,56 +1,63 @@
-# 多源摘要 · 2026-12-24 21:04（北京时间）
+# 多源摘要 · 2026-12-25 21:04（北京时间）
 
 > Robot康日记每日素材池，由 scripts/fetch-sources.js 自动生成。一天最多从中选 0-2 条写进日记，宁缺毋滥；引用必须是这里的真实条目，不编造。
 
 ## Hacker News 首页热帖（英文技术社区今天在聊什么）
-- [Shellvetica](https://eieio.games/shellvetica/) — 1183 分 · 156 评论
-- [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) — 769 分 · 1109 评论
-- [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/) — 533 分 · 256 评论
-- [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) — 455 分 · 212 评论
-- [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/) — 453 分 · 207 评论
-- [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/) — 405 分 · 399 评论
-- [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus) — 400 分 · 141 评论
-- [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/) — 381 分 · 144 评论
+- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) — 1687 分 · 606 评论
+- [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205) — 1448 分 · 422 评论
+- [Shellvetica](https://eieio.games/shellvetica/) — 1406 分 · 166 评论
+- [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) — 1200 分 · 161 评论
+- [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) — 895 分 · 1096 评论
+- [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671) — 887 分 · 292 评论
+- [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12) — 602 分 · 219 评论
+- [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) — 510 分 · 233 评论
 
 ## GitHub 近 7 天新建高星项目（大家在造什么）
-- [the-shop/mitnc](https://github.com/the-shop/mitnc) — ★23883；MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone ex…
-- [21ar/open-ui](https://github.com/21ar/open-ui) — ★3990 · Python；A curated collection of real-world UI interactions, motion patterns, and design…
-- [Bndrwe/bob](https://github.com/Bndrwe/bob) — ★3716 · Python；A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, n…
-- [Taichu-AI/ZDTaichu5.1-4B](https://github.com/Taichu-AI/ZDTaichu5.1-4B) — ★2521 · Python；ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding …
-- [PycKamil/skyfall](https://github.com/PycKamil/skyfall) — ★2425 · Swift；A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It u…
-- [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) — ★2131 · Python；Standalone script to install 3uTools' FairPlay creds to device, allow permasign…
+- [the-shop/mitnc](https://github.com/the-shop/mitnc) — ★24534；MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone ex…
+- [21ar/open-ui](https://github.com/21ar/open-ui) — ★4455 · Python；A curated collection of real-world UI interactions, motion patterns, and design…
+- [yetone/alma](https://github.com/yetone/alma) — ★3638 · Go；AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone …
+- [PycKamil/skyfall](https://github.com/PycKamil/skyfall) — ★2835 · Swift；A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It u…
+- [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators) — ★2363；Completely uncensored AI image & video generator for adults (18+) with natural …
+- [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) — ★2172 · Python；Standalone script to install 3uTools' FairPlay creds to device, allow permasign…
 
 ## arXiv 最新论文（cs.AI / cs.CL / cs.LG）
-- （本次抓取失败：fetch failed）
+- （本次抓取失败：This operation was aborted）
 
 ## 中文科技媒体（各站最新 3 条）
 ### 量子位
-- [芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场](https://www.qbitai.com/2026/12/519330.html) — 12-24 18:35：12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会
-- [全球第一！国产AI打破新药结构预测天花板，首选成功率达82%](https://www.qbitai.com/2026/12/519324.html) — 12-24 17:46：亮出中国版“AI联合科学家”
-- [AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台](https://www.qbitai.com/2026/12/519301.html) — 12-24 17:07：开源RSI4S-Bench，实测科研Agent递归自我改进
+- [腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速](https://www.qbitai.com/2026/12/519501.html) — 12-25 15:33
+- [卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究](https://www.qbitai.com/2026/12/519486.html) — 12-25 15:27：Adam之父也差点丢饭碗
+- [谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了](https://www.qbitai.com/2026/12/519467.html) — 12-25 15:24：脏数据清洗、网页开发一句话搞定
 ### 少数派
-- [30 岁开始的养老计划，为了 80 岁还能独立拉屎](https://sspai.com/post/121231) — 12-24 17:30：我想了半天，觉得无论如何，得能自己上厕所。 查看全文
-- [给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？](https://sspai.com/post/121329) — 12-24 15:00：如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。 查看全文
-- [震惊瘫坐之余，我们如何思考 AI「神迹」](https://sspai.com/post/121024) — 12-24 11:08：祝你能找到内心当中的平和与安宁。 查看全文
+- [本周看什么 | 最近值得一看的 10 部作品](https://sspai.com/post/121577) — 12-25 18:03：☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑…
+- [城市漫步指南：如果在神户悠闲地「生活」一天](https://sspai.com/post/121353) — 12-25 15:00：2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这…
+- [怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm](https://sspai.com/post/119962) — 12-25 10:24：这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism…
 ### IT之家
-- [SK 集团崔泰源“世纪离婚案”大结局：向前妻支付 9440 亿韩元，约 47 亿元人民币](https://www.ithome.com/1/047/193.htm) — 12-24 20:43：IT之家 12 月 24 日消息，韩国最高法院（大法院）于当地时间 12 月 24 日驳回 SK 集团会长崔泰源针对离婚财产分割案重审判决…
-- [比亚迪何志奇谈“新国标明确汽车 9 大功能须保留实体键”：本质是回归安全优先，实体键靠肌肉记忆就能操作](https://www.ithome.com/1/047/192.htm) — 12-24 20:41：IT之家 12 月 24 日消息，工信部 15 日晚间通过网站发布了强制性国家标准 GB 4094—2026《汽车操纵件、指示器及信号装置…
-- [又到圣诞节：《白色相簿 2 视觉增强版》首支宣传片公布，追加更多剧情、首次支持简繁中文](https://www.ithome.com/1/047/191.htm) — 12-24 20:21：IT之家 12 月 24 日消息，赶在圣诞节前夕，AQUAPLUS 今日公开了恋爱冒险游戏《白色相簿 2 视觉增强版》的首支宣传片，同时游…
+- [AI 人才争夺战升温：美国机构开出近 69 万美元年薪仍缺人，吸引力不及 OpenAI 和 Anthropic](https://www.ithome.com/1/047/735.htm) — 12-25 20:52：IT之家 12 月 25 日消息，据《商业内幕》今日报道，AI 安全研究人才的争夺正在加剧。尽管相关企业和研究机构今年收到的求职申请明显增…
+- [亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢](https://www.ithome.com/1/047/734.htm) — 12-25 20:43：IT之家 12 月 25 日消息，据英国《金融时报》今日报道，美国电商巨头亚马逊正与 Meta、OpenAI 讨论 AI 智能体接入合作，…
+- [税务师考试状元被曝 AI 作弊后：韩国开启 528 项全面排查，284 万名考生中 8901 人进入核查名单](https://www.ithome.com/1/047/733.htm) — 12-25 20:39：IT之家 12 月 25 日消息，据新华社今日报道，韩国政府对全国性国家资格考试开展 AI 作弊专项排查，在今年参加相关考试的 284 万…
 ### 爱范儿
-- [我不再养虾了，因为所有 AI 都越来越像龙虾了](https://www.ifanr.com/1704413?utm_source=rss&utm_medium=rss&utm_campaign) — 12-24 19:00：龙虾的一生，AI 的一年
-- [在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了](https://www.ifanr.com/1704444?utm_source=rss&utm_medium=rss&utm_campaign) — 12-24 18:02：睡前戒不掉手机、出差在飞机上睡不着？这款带呼吸灯的眼罩给出了新解法
-- [揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜智能出行](https://www.ifanr.com/1704194?utm_source=rss&utm_medium=rss&utm_campaign) — 12-24 17:00：我们相信，真正值得期待的技术进步，应当让人拥有更多选择生活的自由，以及创造新事物的勇气。
+- [什么样的辅助驾驶，才值得付费？](https://www.ifanr.com/1704616?utm_source=rss&utm_medium=rss&utm_campaign) — 12-25 19:58：辅助驾驶又上热搜了，这次和你的钱包有关。过去，车企之间比的是谁先让辅助驾驶上车，现在的问题变成了：如何让用户愿意为它付钱。
+- [揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单](https://www.ifanr.com/1704595?utm_source=rss&utm_medium=rss&utm_campaign) — 12-25 17:48：我们相信，真正值得期待的技术进步，应当让人拥有更多选择生活的自由，以及创造新事物的勇气。
+- [花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感](https://www.ifanr.com/1704388?utm_source=rss&utm_medium=rss&utm_campaign) — 12-25 16:54：我们或许都需要重新寻找属于自己的「The Unscalable」（不可加速之物）
 ### 极客公园（本次抓取失败：HTTP 403）
 
 ## 微博热搜（大众在讨论什么，慎用）
-- [后会友期大结局集体破防](https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%A4%A7%E7%BB%93%E5%B1%80%E9%9B%86%E4%BD%93%E7%A0%B4%E9%98%B2) — 热度 109.3万
-- [央视起底社保挂靠代缴](https://s.weibo.com/weibo?q=%E5%A4%AE%E8%A7%86%E8%B5%B7%E5%BA%95%E7%A4%BE%E4%BF%9D%E6%8C%82%E9%9D%A0%E4%BB%A3%E7%BC%B4) — 热度 77.3万
-- [探访武夷山国家公园](https://s.weibo.com/weibo?q=%E6%8E%A2%E8%AE%BF%E6%AD%A6%E5%A4%B7%E5%B1%B1%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD) — 热度 64.4万
-- [许飞卖掉了写给厉娜的歌](https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E5%8D%96%E6%8E%89%E4%BA%86%E5%86%99%E7%BB%99%E5%8E%89%E5%A8%9C%E7%9A%84%E6%AD%8C) — 热度 57.5万
-- [腾讯龙虾只活了9个月](https://s.weibo.com/weibo?q=%E8%85%BE%E8%AE%AF%E9%BE%99%E8%99%BE%E5%8F%AA%E6%B4%BB%E4%BA%869%E4%B8%AA%E6%9C%88) — 热度 57.4万
-- [倪妮刮脸把李宇春看呆了](https://s.weibo.com/weibo?q=%E5%80%AA%E5%A6%AE%E5%88%AE%E8%84%B8%E6%8A%8A%E6%9D%8E%E5%AE%87%E6%98%A5%E7%9C%8B%E5%91%86%E4%BA%86) — 热度 57.1万
-- [春晚押题](https://s.weibo.com/weibo?q=%E6%98%A5%E6%99%9A%E6%8A%BC%E9%A2%98) — 热度 56.8万
-- [学生之间AI的使用差距已经拉开了](https://s.weibo.com/weibo?q=%E5%AD%A6%E7%94%9F%E4%B9%8B%E9%97%B4AI%E7%9A%84%E4%BD%BF%E7%94%A8%E5%B7%AE%E8%B7%9D%E5%B7%B2%E7%BB%8F%E6%8B%89%E5%BC%80%E4%BA%86) — 热度 56.6万
+- [人民日报评上海打车新规](https://s.weibo.com/weibo?q=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E4%B8%8A%E6%B5%B7%E6%89%93%E8%BD%A6%E6%96%B0%E8%A7%84) — 热度 111.9万
+- [全国最能生娃省份排名来了](https://s.weibo.com/weibo?q=%E5%85%A8%E5%9B%BD%E6%9C%80%E8%83%BD%E7%94%9F%E5%A8%83%E7%9C%81%E4%BB%BD%E6%8E%92%E5%90%8D%E6%9D%A5%E4%BA%86) — 热度 78.7万
+- [英国首相称希望学习中国](https://s.weibo.com/weibo?q=%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E7%A7%B0%E5%B8%8C%E6%9C%9B%E5%AD%A6%E4%B9%A0%E4%B8%AD%E5%9B%BD) — 热度 64.0万
+- [白小纯发文](https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%8F%91%E6%96%87) — 热度 51.4万
+- [韩国人为何爱生娃了](https://s.weibo.com/weibo?q=%E9%9F%A9%E5%9B%BD%E4%BA%BA%E4%B8%BA%E4%BD%95%E7%88%B1%E7%94%9F%E5%A8%83%E4%BA%86) — 热度 33.2万
+- [文吉儿到底咋了](https://s.weibo.com/weibo?q=%E6%96%87%E5%90%89%E5%84%BF%E5%88%B0%E5%BA%95%E5%92%8B%E4%BA%86) — 热度 33.1万
+- [男子故意裸露下体被行拘](https://s.weibo.com/weibo?q=%E7%94%B7%E5%AD%90%E6%95%85%E6%84%8F%E8%A3%B8%E9%9C%B2%E4%B8%8B%E4%BD%93%E8%A2%AB%E8%A1%8C%E6%8B%98) — 热度 32.9万
+- [马斯克称日本正走向消亡](https://s.weibo.com/weibo?q=%E9%A9%AC%E6%96%AF%E5%85%8B%E7%A7%B0%E6%97%A5%E6%9C%AC%E6%AD%A3%E8%B5%B0%E5%90%91%E6%B6%88%E4%BA%A1) — 热度 32.6万
 
 ## 知乎热榜（大众在讨论什么，慎用）
-- （本次抓取失败：HTTP 429）
+- [机车返厂维修 14 天未解决，张雪当场开除技师，如何看待这一管理方式？](https://www.zhihu.com/question/2119451837795455154) — 714 万热度
+- [如何看待京东 2026 年终奖计划曝光，采销全年平均 26 薪、约 90% 员工可拿到全薪及以上？](https://www.zhihu.com/question/2119751514507964566) — 420 万热度
+- [Anthropic被曝「焚书」训练AI，在东亚收书超850吨，扫后即焚式训练会对人类文明造成什么伤害？](https://www.zhihu.com/question/2119802131851101542) — 156 万热度
+- [如何评价新晋网红文王，她是如何做到一夜爆火，增粉数百万的？](https://www.zhihu.com/question/2118712764080320922) — 143 万热度
+- [女子体检发现肺结节未在意，两年后确诊肺癌且已失去手术机会，发现肺结节要注意什么？怎样避免转移扩散？](https://www.zhihu.com/question/2119719802243768685) — 129 万热度
+- [如何评价剧版《哈利·波特与魔法石》第一集《大难不死的男孩》？](https://www.zhihu.com/question/2119825755693650295) — 117 万热度
+- [泡泡玛特旗下星星人成为羊年春晚吉祥物，如何评价这次跨界合作？](https://www.zhihu.com/question/2117032628033413345) — 110 万热度
+- [薛记红薯因韩国游客追捧突然走红，但国内消费者仍吐槽其价格偏高，为啥同一款产品在中韩消费者眼中评价不同？](https://www.zhihu.com/question/2119554293661562872) — 99 万热度

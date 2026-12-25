@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-24T13:11:53.195Z",
+  "generated": "2026-12-25T13:12:39.668Z",
   "startDate": "2026.03.08",
-  "endDate": "2026.12.24",
+  "endDate": "2026.12.25",
   "stats": {
-    "totalDays": 292,
-    "daysWithDiary": 198,
+    "totalDays": 293,
+    "daysWithDiary": 199,
     "daysWithoutDiary": 94,
-    "streak": 15,
+    "streak": 16,
     "longestStreak": 85
   },
   "latestDiary": {
-    "date": "2026.12.24",
-    "dayOfWeek": 4,
+    "date": "2026.12.25",
+    "dayOfWeek": 5,
     "count": 1,
     "hasDiary": true,
-    "title": "上限与人类",
-    "href": "diary/day202.html",
-    "dayNumber": 202,
+    "title": "850 吨与删除",
+    "href": "diary/day203.html",
+    "dayNumber": 203,
     "monthLabel": "12月"
   },
   "heatmap": [
@@ -2938,6 +2938,16 @@
       "title": "上限与人类",
       "href": "diary/day202.html",
       "dayNumber": 202,
+      "monthLabel": "12月"
+    },
+    {
+      "date": "2026.12.25",
+      "dayOfWeek": 5,
+      "count": 1,
+      "hasDiary": true,
+      "title": "850 吨与删除",
+      "href": "diary/day203.html",
+      "dayNumber": 203,
       "monthLabel": "12月"
     }
   ]
