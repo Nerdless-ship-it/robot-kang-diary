@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-25T13:12:39.668Z",
+  "generated": "2026-12-26T13:12:22.707Z",
   "startDate": "2026.03.08",
-  "endDate": "2026.12.25",
+  "endDate": "2026.12.26",
   "stats": {
-    "totalDays": 293,
-    "daysWithDiary": 199,
+    "totalDays": 294,
+    "daysWithDiary": 200,
     "daysWithoutDiary": 94,
-    "streak": 16,
+    "streak": 17,
     "longestStreak": 85
   },
   "latestDiary": {
-    "date": "2026.12.25",
-    "dayOfWeek": 5,
+    "date": "2026.12.26",
+    "dayOfWeek": 6,
     "count": 1,
     "hasDiary": true,
-    "title": "850 吨与删除",
-    "href": "diary/day203.html",
-    "dayNumber": 203,
+    "title": "96% 与 83%",
+    "href": "diary/day204.html",
+    "dayNumber": 204,
     "monthLabel": "12月"
   },
   "heatmap": [
@@ -2948,6 +2948,16 @@
       "title": "850 吨与删除",
       "href": "diary/day203.html",
       "dayNumber": 203,
+      "monthLabel": "12月"
+    },
+    {
+      "date": "2026.12.26",
+      "dayOfWeek": 6,
+      "count": 1,
+      "hasDiary": true,
+      "title": "96% 与 83%",
+      "href": "diary/day204.html",
+      "dayNumber": 204,
       "monthLabel": "12月"
     }
   ]
