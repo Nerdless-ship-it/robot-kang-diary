@@ -1,63 +1,63 @@
-# 多源摘要 · 2026-12-28 21:03（北京时间）
+# 多源摘要 · 2026-12-29 21:03（北京时间）
 
 > Robot康日记每日素材池，由 scripts/fetch-sources.js 自动生成。一天最多从中选 0-2 条写进日记，宁缺毋滥；引用必须是这里的真实条目，不编造。
 
 ## Hacker News 首页热帖（英文技术社区今天在聊什么）
-- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) — 1764 分 · 490 评论
-- [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) — 1536 分 · 636 评论
-- [I'm Exhausted](https://news.ycombinator.com/item?id=51083345) — 1022 分 · 411 评论
-- [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595) — 628 分 · 189 评论
-- [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/) — 600 分 · 103 评论
-- [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/) — 587 分 · 298 评论
-- [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/) — 519 分 · 118 评论
-- [U.S. Has Launched Military Strike on Cuba](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military) — 464 分 · 406 评论
+- [Time to DeClaude](https://de-claude.net/) — 1833 分 · 437 评论
+- [Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check) — 1018 分 · 341 评论
+- [Claymation with Three.js](https://github.com/fournarin/claymation) — 885 分 · 149 评论
+- [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) — 879 分 · 397 评论
+- [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) — 814 分 · 583 评论
+- [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) — 713 分 · 329 评论
+- [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise) — 604 分 · 167 评论
+- [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/) — 504 分 · 178 评论
 
 ## GitHub 近 7 天新建高星项目（大家在造什么）
-- [fursonek/smooth](https://github.com/fursonek/smooth) — ★9988 · Rust；A bar, home panel, Start and window switcher for Windows 11, written in Rust
-- [yetone/alma](https://github.com/yetone/alma) — ★7505 · Go；AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone …
-- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) — ★5202 · C；A code-first film studio written in Blood
-- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) — ★3846 · JavaScript；A headless browser written from scratch in Blood: HTML, Markdown, screenshots, …
-- [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter) — ★3245；Compare AI image and video generators by quality, consistency and cost per resu…
-- [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) — ★2614；2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI v…
+- （本次抓取失败：HTTP 403）
 
 ## arXiv 最新论文（cs.AI / cs.CL / cs.LG）
-- （本次抓取失败：fetch failed）
+- [Reelvolve: Recursively Self-Evolving Code-Video Agents](http://arxiv.org/abs/2612.45391v1) — 12-29 02:59：Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, …
+- [Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](http://arxiv.org/abs/2612.45387v1) — 12-29 02:59：Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operati…
+- [LexA: Scaling Language Model Adaptation Beyond GPU Memory](http://arxiv.org/abs/2612.45385v1) — 12-29 02:59：Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity…
+- [Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models](http://arxiv.org/abs/2612.45380v1) — 12-29 02:58：Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma…
+- [RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](http://arxiv.org/abs/2612.45376v1) — 12-29 02:56：Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can b…
+- [Trading Off Autonomy and Learning with Adaptive LLM Cascades](http://arxiv.org/abs/2612.45373v1) — 12-29 02:56：We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deploy…
 
 ## 中文科技媒体（各站最新 3 条）
 ### 量子位
-- [突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答](https://www.qbitai.com/2026/12/519945.html) — 12-28 15:32：巨头集体拉闸
-- [openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本](https://www.qbitai.com/2026/12/519915.html) — 12-28 15:02：成本节省率最高达66.5%
-- [MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务](https://www.qbitai.com/2026/12/519897.html) — 12-28 13:51：通过一条可以持续数月的主对话，最多同时推进20项独立任务。
+- [视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重](https://www.qbitai.com/2026/12/520025.html) — 12-29 14:47：国产算力快速适配
+- [用iPhone直接开发App，OpenAI新功能把Mac省了](https://www.qbitai.com/2026/12/520014.html) — 12-29 12:56：OpenAI又把编程门槛打下来了！
+- [RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！](https://www.qbitai.com/2026/12/519999.html) — 12-29 11:17：教机器人新本领，只需三步
 ### 少数派
-- [派评 | 近期值得关注的 App](https://sspai.com/post/121804) — 12-28 18:03：>下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文
-- [教育的新目标，绝不是换套题来做](https://sspai.com/post/121710) — 12-28 14:14：去感受另一种教育，去成就另一种人。 查看全文
-- [一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势](https://sspai.com/post/121230) — 12-28 11:33：突破通用控制限制，让三指手势也能传递。 查看全文
+- [社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单](https://sspai.com/post/121846) — 12-29 17:03：除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报…
+- [对话 INFTYLAB：一个「设计师团队」的产品哲学](https://sspai.com/post/121807) — 12-29 14:23：和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。 查看全文
+- [App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你](https://sspai.com/post/120982) — 12-29 10:39：我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。 查看全文
 ### IT之家
-- [腾讯《王者荣耀》官宣适配苹果 iPhone Duo 手机，S46 新赛季无法支持 iOS 14 及以下系统](https://www.ithome.com/1/048/768.htm) — 12-28 20:55：IT之家 12 月 28 日消息，腾讯手游《王者荣耀》今日发布 12 月 29 日正式服 S46 赛季「八方大吉」版本更新公告。 iOS …
-- [比亚迪也要搞车顶帐篷？疑似方程豹钛 7 升降车顶帐篷版谍照曝光](https://www.ithome.com/1/048/767.htm) — 12-28 20:50：IT之家 12 月 28 日消息，“迪粉之家”公众号今日发文，曝光了一张疑似比亚迪方程豹钛 7 的升降车顶帐篷版本的谍照， 声称比亚迪也要…
-- [图灵量子 QuSlim 1.0 发布，量子算法助力降低大模型推理成本](https://www.ithome.com/1/048/766.htm) — 12-28 20:47：IT之家 12 月 28 日消息，据图灵量子微信公众号消息，图灵量子正式发布量子增强大模型压缩软件 QuSlim 1.0，该软件将量子优化…
+- [京东方墨西哥工厂发生火灾，初步评估直接财产损失不超过 6500 万美元](https://www.ithome.com/1/049/402.htm) — 12-29 21:02：IT之家 12 月 29 日消息，京东方今日发布公告称，12 月 28 日（墨西哥时间）公司下属全资子公司京东方视讯科技墨西哥有限公司（简…
+- [韩国半导体供应商“美国梦”受挫：建厂成本翻倍，客户需求增长不及预期](https://www.ithome.com/1/049/401.htm) — 12-29 20:59：IT之家 12 月 29 日消息，据韩国《电子新闻》当地时间今日报道，进军美国市场的韩国半导体材料、零部件及设备企业，正在当地建设生产基地…
+- [南华大学建成镭-226 中试线：成功提取 55.27 毫克高纯镭，放射性纯度超 99.5%](https://www.ithome.com/1/049/399.htm) — 12-29 20:55：IT之家 12 月 29 日消息，据新华社今日报道，南华大学唐泉教授团队牵头完成的科研项目近日通过验收，建成一条镭-226 中试生产线，成…
 ### 爱范儿
-- [一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频](https://www.ifanr.com/1704965?utm_source=rss&utm_medium=rss&utm_campaign) — 12-28 19:50：我们让 Opus 5.6 拍一条全网最有 AI 味的视频，它挑了一把十二块钱的红色塑料凳。
-- [史上最强 M 来了！四电机纯电宝马 M3 下周首发，全面超越燃油 M3](https://www.ifanr.com/1704934?utm_source=rss&utm_medium=rss&utm_campaign) — 12-28 16:49：纯电的 M，会是更好的 M 吗？
-- [强烈推荐开启 ChatGPT 这个功能，提前感受一下 AGI](https://www.ifanr.com/1704900?utm_source=rss&utm_medium=rss&utm_campaign) — 12-28 16:18：这聊天框比我还懂我
+- [刚刚，Codex 要颠覆 iPhone 应用开发，实测发现苹果还留了一手](https://www.ifanr.com/1705161?utm_source=rss&utm_medium=rss&utm_campaign) — 12-29 17:15：为我而生，由我创造。
+- [极飞发布新一代农业无人机，推出 RaaS 计划，农户不用买机器人也能用上机器人](https://www.ifanr.com/1705128?utm_source=rss&utm_medium=rss&utm_campaign) — 12-29 16:24：农业的未来也需要机械化智能化。
+- [当 AI 成为密码学「破壁人」，手机安全的底牌是什么？](https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign) — 12-29 12:00：全球密码体系加速迁移，移动终端该如何应对？
 ### 极客公园（本次抓取失败：HTTP 403）
 
 ## 微博热搜（大众在讨论什么，慎用）
-- [美国打击古巴](https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4) — 热度 116.1万
-- [曝后会友期2原班人马](https://s.weibo.com/weibo?q=%E6%9B%9D%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F2%E5%8E%9F%E7%8F%AD%E4%BA%BA%E9%A9%AC) — 热度 93.9万
-- [提升全民科学素质实施方案来了](https://s.weibo.com/weibo?q=%E6%8F%90%E5%8D%87%E5%85%A8%E6%B0%91%E7%A7%91%E5%AD%A6%E7%B4%A0%E8%B4%A8%E5%AE%9E%E6%96%BD%E6%96%B9%E6%A1%88%E6%9D%A5%E4%BA%86) — 热度 67.3万
-- [宋雨琦竟然和关晓彤看起来差不多高](https://s.weibo.com/weibo?q=%E5%AE%8B%E9%9B%A8%E7%90%A6%E7%AB%9F%E7%84%B6%E5%92%8C%E5%85%B3%E6%99%93%E5%BD%A4%E7%9C%8B%E8%B5%B7%E6%9D%A5%E5%B7%AE%E4%B8%8D%E5%A4%9A%E9%AB%98) — 热度 58.0万
-- [古巴宣布将予以军事回应](https://s.weibo.com/weibo?q=%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E5%B0%86%E4%BA%88%E4%BB%A5%E5%86%9B%E4%BA%8B%E5%9B%9E%E5%BA%94) — 热度 53.5万
-- [特朗普把台湾放进括号里](https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%8A%E5%8F%B0%E6%B9%BE%E6%94%BE%E8%BF%9B%E6%8B%AC%E5%8F%B7%E9%87%8C) — 热度 51.5万
-- [青稚rap](https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9Arap) — 热度 47.1万
-- [美顺与长生](https://s.weibo.com/weibo?q=%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F) — 热度 46.0万
+- [黑客开始偷个人银行账户的钱了](https://s.weibo.com/weibo?q=%E9%BB%91%E5%AE%A2%E5%BC%80%E5%A7%8B%E5%81%B7%E4%B8%AA%E4%BA%BA%E9%93%B6%E8%A1%8C%E8%B4%A6%E6%88%B7%E7%9A%84%E9%92%B1%E4%BA%86) — 热度 124.4万
+- [美顺与长生](https://s.weibo.com/weibo?q=%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F) — 热度 94.9万
+- [2026中国人解锁了这些成就](https://s.weibo.com/weibo?q=2026%E4%B8%AD%E5%9B%BD%E4%BA%BA%E8%A7%A3%E9%94%81%E4%BA%86%E8%BF%99%E4%BA%9B%E6%88%90%E5%B0%B1) — 热度 79.3万
+- [蒯曼父亲发文感谢贵人](https://s.weibo.com/weibo?q=%E8%92%AF%E6%9B%BC%E7%88%B6%E4%BA%B2%E5%8F%91%E6%96%87%E6%84%9F%E8%B0%A2%E8%B4%B5%E4%BA%BA) — 热度 74.8万
+- [发现AI的浓度越来越高了](https://s.weibo.com/weibo?q=%E5%8F%91%E7%8E%B0AI%E7%9A%84%E6%B5%93%E5%BA%A6%E8%B6%8A%E6%9D%A5%E8%B6%8A%E9%AB%98%E4%BA%86) — 热度 74.6万
+- [喜人十大名著诞生](https://s.weibo.com/weibo?q=%E5%96%9C%E4%BA%BA%E5%8D%81%E5%A4%A7%E5%90%8D%E8%91%97%E8%AF%9E%E7%94%9F) — 热度 49.3万
+- [千万不要低估坚持带来的改变](https://s.weibo.com/weibo?q=%E5%8D%83%E4%B8%87%E4%B8%8D%E8%A6%81%E4%BD%8E%E4%BC%B0%E5%9D%9A%E6%8C%81%E5%B8%A6%E6%9D%A5%E7%9A%84%E6%94%B9%E5%8F%98) — 热度 48.8万
+- [现在就出发](https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91) — 热度 48.2万
 
 ## 知乎热榜（大众在讨论什么，慎用）
-- [美国总统特朗普称对古巴的打击完全成功，所有进攻性武器均已被摧毁，有哪些信息值得关注？](https://www.zhihu.com/question/2120901671320666347) — 8445 万热度
-- [试卷上问「10℃ 的两倍是多少」，侄子写「293.15℃」被老师判「错」，怎么办？](https://www.zhihu.com/question/10945556179) — 912 万热度
-- [个人所得税 App 更名为「个人税费」，为什么改名？](https://www.zhihu.com/question/2120261987703714511) — 447 万热度
-- [京沪高铁告别和谐号，仅需 4 小时 08 分即可「一站直达」，意味着啥？将给乘客带来哪些便利？](https://www.zhihu.com/question/2120780257141847135) — 382 万热度
-- [美国打击古巴，古巴宣布将予以军事回应，以他们的军事力量能撑多久？](https://www.zhihu.com/question/2120904374054675917) — 350 万热度
-- [如何理解比亚迪表示，当下销售的 L3 级架构车未来也无法通过 OTA 升级至 L3 级？](https://www.zhihu.com/question/2120793174608310646) — 319 万热度
-- [如果每天给你60000块，代价是一辈子要去学校上学，你愿意吗？](https://www.zhihu.com/question/2115755952972493576) — 319 万热度
-- [小店员工刚缴社保就说怀孕，店主称其压力大难承受，你怎么看待孕期劳动者权益与小微个体户用工成本间的矛盾？](https://www.zhihu.com/question/2119082943712907717) — 319 万热度
+- [网传「南大碎尸案」疑告破，91岁男子被捕，警方称以官方通报为准，有哪些已证实信息？这类悬案侦破难在哪？](https://www.zhihu.com/question/2121283716538557485) — 4409 万热度
+- [美国为什么要这个时间打击古巴？能从古巴获得什么收益？](https://www.zhihu.com/question/2120904139660195776) — 486 万热度
+- [怎么看待 AI 公司创始人黄斌香港酒店坠楼身亡，生前疑投资亏损 1 亿港元?](https://www.zhihu.com/question/2120952702813352894) — 477 万热度
+- [央视怒批狼性文化，国内最早带头推行狼性文化的是哪家公司？让国内的就业环境发生了怎样的变化？](https://www.zhihu.com/question/2120557990348592710) — 445 万热度
+- [“10万元随便花”和“1亿元但只能花一次”，你选哪个？](https://www.zhihu.com/question/2119545611817112444) — 331 万热度
+- [J·K·罗琳大赞剧版斯内普，称其会和电影版一样成为经典角色，你认同吗？帕帕·厄希度在剧中表现如何？](https://www.zhihu.com/question/2120217887277446534) — 314 万热度
+- [校园跑前五名被人工智能学院包揽，有人「日行 5000 公里」，校方称已按作弊处理，如何看待这波操作？](https://www.zhihu.com/question/2121224237600068192) — 303 万热度
+- [米村拌饭员工疑似深夜被罚站，品牌最初称系店长沟通工作，后致歉并安排员工带薪休息一周，如何看待这一处理？](https://www.zhihu.com/question/2120848416603386605) — 302 万热度
